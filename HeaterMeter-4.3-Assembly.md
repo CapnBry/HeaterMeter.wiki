@@ -7,8 +7,8 @@
 
 ## Parts
 
-* Everything from the [FIXME Mouser project](FIXME)
-* A set of HeaterMeter v4.3 PCBs - see below *$??FIXME*
+* Everything from the two Mouser projects [Base](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=73e9cd6ae8) and [LCD/Button](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=cbae2eb456)
+* A set of HeaterMeter v4.3 PCBs - see below *$19*
 * [12V 1A](http://www.amazon.com/s/ref=as_li_ss_tl?_encoding=UTF8&camp=1789&creative=390957&field-keywords=12v%20regulated%202.1mm&linkCode=ur2&rh=n%3A172282%2Ck%3A12v%20regulated%202.1mm&tag=httpcapnbrnet-20&url=search-alias%3Delectronics&linkId=DIH3GSYISX224HCY) (or greater) power adapter with 2.1mm barrel jack (tip positive) 
 * [[HeaterMeter Probes]] minimum 1, up to 4 *$10-15 ea*
 * [RaspberryPi](http://www.raspberrypi.org/)
@@ -25,10 +25,23 @@
 
 ## HeaterMeter PCB
 
+There are two circuit boards (PCBs) needed to assemble the full HeaterMeter which can be sourced from your choice of locations. These can be obtained either by finding someone who has extra (they're usually ordered in 3s and you probably only need one) or by ordering your own set. To order your own set, use any online PCB fab service which supports gerber files. [OSH Park](http://oshpark.com/) is the preferred online service for the U.S., due to their quick turnaround, impeccable output, friendly service, and reasonable prices. Just upload the "dorkbot" zip file to their service and pay them. You'll have boards in your hands in about two weeks.
+
+* OSH Park [Base](https://www.oshpark.com/shared_projects/l5aBL3Ai)
+
+![Base Render](http://heatermeter.com/devel/pcb/hm-4.3/render-base.jpg)
+* OSH Park [LCD/Button](https://www.oshpark.com/shared_projects/c29pZaTC)
+
+![LCD Render](http://heatermeter.com/devel/pcb/hm-4.3/render-lcd.jpg)
+* Schematic Image [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterPi.png) and [Button/LCD](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD.png)
+* EAGLE 6 [schematics and boards](http://heatermeter.com/devel/pcb/hm-4.3/)
+* DorkBot/OSH Park [cam job](http://heatermeter.com/devel/pcb/hm-4.3/DorkbotBry.cam) or cam output [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterPi-433-dorkbot.zip) and [LCD/Button](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD-433-dorkbot.zip). Use cam output if you just want a board made with no modifications.
+* Individual PCBs can be ordered from the [Official HeaterMeter Store](https://store.heatermeter.com/)
+
 ## Assembly
 
 Due to the modular nature of the parts, the build instructions are separated into multiple steps.
 
-1. Thermocouple SMD soldering
+1. Thermocouple SMD assembly and testing
 1. HeaterMeter main board assembly
 1. HeaterMeter LCD board assembly
