@@ -56,3 +56,11 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 
 **Step 4** Install these parts in the order listed above. The power MOSFET Q3's leads can be easily formed to the right dimensions by simply inserting it into its hole then bending it down into position. Soldering the tab of the MOSFET to the PCB is not required for the standard blower. Then, install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328P chip into socket IC2 at this time. The alarm speaker can then be installed in any orientation.
 
+***
+
+|Qty|Value     |Device                |Parts|
+|---|----------|----------------------|-----|
+3|BS170|BS170|Q1, Q2, Q5
+1|MCP1700-33|MCP1700-33|IC4
+
+**Step 5** Signal MOSFETs and 3.3V regulator. These are the pieces that look like tiny black water towers with 3 legs. Bend the center lead back at a right angle to the body and then bend it down using your needle nose pliers. The flat front of these devices should be matched to the flat front on the silkscreen of the PCB.
