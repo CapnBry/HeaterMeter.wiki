@@ -46,3 +46,13 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 
 **Step 3** Diodes. The rectifier diodes have a white line on them to indicate their polarity and should be installed so their white line matches the white line marking on the PCB. Both diodes are identical, either diode can go in either footprint.
 
+***
+
+|Qty|Value     |Device                |Parts|
+|---|----------|----------------------|-----|
+1|  FQU11P06TU | MOSFET-P             | Q3                                |
+1|DIP28|DIP28|IC2-SOCK|
+1|ALARM|SPEAKER/AL11P|SP1|
+
+**Step 4** Install these parts in the order listed above. The power MOSFET Q3's leads can be easily formed to the right dimensions by simply inserting it into its hole then bending it down into position. Soldering the tab of the MOSFET to the PCB is not required for the standard blower. Then, install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328P chip into socket IC2 at this time. The alarm speaker can then be installed in any orientation.
+
