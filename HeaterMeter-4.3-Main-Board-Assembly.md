@@ -52,9 +52,10 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 |---|----------|----------------------|-----|
 1|  FQU11P06TU | MOSFET-P             | Q3                                |
 1|DIP28|DIP28|IC2-SOCK|
+1|PCC-SMP|PCC-SMP-K|J4|
 1|ALARM|SPEAKER/AL11P|SP1|
 
-**Step 4** Install these parts in the order listed above. The power MOSFET Q3's leads can be easily formed to the right dimensions by simply inserting it into its hole then bending it down into position. Soldering the tab of the MOSFET to the PCB is not required for the standard blower. Then, install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328P chip into socket IC2 at this time. The alarm speaker can then be installed in any orientation.
+**Step 4** Install these parts in the order listed above. The power MOSFET Q3's leads can be easily formed to the right dimensions by simply inserting it into its hole then bending it down into position. Soldering the tab of the MOSFET to the PCB is not required for the standard blower. Then, install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328P chip into socket IC2 at this time. If assembling a HeaterMeter with a thermocouple, install the thermocouple jack and copper support strap. The alarm speaker can then be installed in any orientation.
 
 ***
 
@@ -64,3 +65,47 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 1|MCP1700-33|MCP1700-33|IC4
 
 **Step 5** Signal MOSFETs and 3.3V regulator. These are the pieces that look like tiny black water towers with 3 legs. Bend the center lead back at a right angle to the body and then bend it down using your needle nose pliers. The flat front of these devices should be matched to the flat front on the silkscreen of the PCB.
+
+***
+
+|Qty|Value     |Device                |Parts|
+|---|----------|----------------------|-----|
+1|OKI-78SR-5|OKI-78SR-05H|IC1
+1|Pi|PINHD-2X13|JP1
+1|16MHz|RESONATORRESONATOR-PTH|Y1
+
+**Step 6** Again install these components in the listed order. The 5V regulator sub-board, 26 pin RaspberryPi connector, and the larger 3 pin orange blob 16MHz resonator. The orientation only matters on the 5V regulator.
+
+***
+
+|Qty|Value     |Device                |Parts|
+|---|----------|----------------------|-----|
+5|  10k 1%     | R-US_0207          | R5, R16, R17, R18, R20            |
+5|  100k       | R-US_0204          | R19, R22, R23, R28, R29           |
+
+**Step 7** The leftover resistors from step 1 are installed now for each of the probe jacks. There isn't enough room on the PCB for the silkscreen for all the 100k resistors, so again populate all the resistors in the 100k block. Do not install 10k resistor R18 in the pit jack if using a thermocouple.
+
+***
+
+|Qty|Value     |Device                |Parts|
+|---|----------|----------------------|-----|
+1|  220u       | INDUCTOR9MM          | L1                                |
+1|  100u/25    | CPOL-USE2.5-6        | C4                                |
+2|  100u/10    | CPOL-USE2.5-5        | C5, C6                            |
+1|  47u/25     | CPOL-USE2.5-5        | C12                               |
+
+**Step 8** Power inductor and electrolytic capacitors. The inductor has no polarity, insert it in a haphazard manner. The capacitor "cans" have a line going down the side which indicates the negative side, the PCB has a teeny plus symbol to indicate the positive side. Use deductive reasoning to ascertain the correct orientation.
+
+***
+
+|Qty|Value     |Device                |Parts|
+|---|----------|----------------------|-----|
+1|POW|POWER_JACKPTH|J9|
+1-4|Probes|AUDIO-MONO|JP3, JP4, JP5, JP6|
+1|  RJ45-8     | RJ45-8               | JP2                               |
+
+**Step 10** Rounding out the bottom-side assembly are the remaining I/O jacks. You're in the home stretch now. Do not install JP3 if creating a thermocouple variant.
+
+***
+
+The HeaterMeter base board is now complete. The board can be tested by attaching it to the Raspberry Pi and booting it, or  continue to the LCD board assembly.
