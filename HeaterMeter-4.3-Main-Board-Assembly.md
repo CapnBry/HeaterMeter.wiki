@@ -104,7 +104,7 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 1-4|Probes|AUDIO-MONO|JP3, JP4, JP5, JP6|
 1|  RJ45-8     | RJ45-8               | JP2                               |
 
-**Step 10** Rounding out the bottom-side assembly are the remaining I/O jacks. You're in the home stretch now. Do not install JP3 if creating a thermocouple variant.
+**Step 9** Rounding out the bottom-side assembly are the remaining I/O jacks. You're in the home stretch now. Do not install JP3 if creating a thermocouple variant.
 
 ***
 
