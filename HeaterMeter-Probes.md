@@ -38,11 +38,11 @@ Thermoworks Pro Series probes for their ChefAlarm system work well, and respond 
 
 Recommended HeaterMeter resistance: 10k ohm (standard)
 
-  * Models all available from [Thermoworks](http://www.thermoworks.com/products/alarm/chefalarm.html#ProbeTab)
-  * TX-1001X-OP [Amazon](https://www.amazon.com/dp/B00EZB8W0K/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00EZB8W0K&adid=03P1SGNDWFZ85JC5W569&)
-  * TX-1002X-NP Needle Probe (500F max cable temperature) [Amazon](https://www.amazon.com/dp/B00EZBB8AQ/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00EZBB8AQ&adid=0J280WDZFM7N5XZM4XF3&)
-  * TX-1003X-AP Air Probe with Grate Clip
-  * TX-1004X-SP Straight Penetration Probe
+  * **Models all available from [Thermoworks](http://www.thermoworks.com/products/alarm/chefalarm.html#ProbeTab)**
+  * TX-1001X-OP [Amazon](https://www.amazon.com/dp/B00EZB8W0K/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00EZB8W0K&adid=03P1SGNDWFZ85JC5W569&) / [UK Supplier](http://thermometer.co.uk/probes-leads-fittings/1100-chefalarm-penetration-probe.html)
+  * TX-1002X-NP Needle Probe (500F max cable temperature) [Amazon](https://www.amazon.com/dp/B00EZBB8AQ/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00EZBB8AQ&adid=0J280WDZFM7N5XZM4XF3&) / [UK Supplier](http://thermometer.co.uk/probes-leads-fittings/1101-mini-needle-probe-for-chefalarm.html)
+  * TX-1003X-AP Air Probe with Grate Clip [UK Supplier](http://thermometer.co.uk/probes-leads-fittings/1186-dot-oven-probe-and-clip.html)
+  * TX-1004X-SP Straight Penetration Probe [Amazon](https://www.amazon.com/ThermoWorks-Straight-Penetration-Probe-ChefAlarm/dp/B00OI51Q42/ref=as_li_ss_tl?ie=UTF8&qid=1469186287&sr=8-3&keywords=thermoworks+pro-series&linkCode=ll1&tag=httpcapnbrnet-20&linkId=9e788c305c2135763f98f1e136206385) / [UK Supplier](http://thermometer.co.uk/probes-leads-fittings/1175-penetration-probe-for-dot-or-chefalarm.html)
   * TX-1005X-12 12 Inch Probe
 
 ## Maverick ET-732
