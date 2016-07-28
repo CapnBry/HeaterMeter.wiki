@@ -22,10 +22,10 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 |---|----------|----------------------|-----|
 3|  1k         | R-US_0204/7          | R1, R3, R21                       |
 1|  2k2        | R-US_0204/7          | R14                               |
-5|  10k 1%     | R-US_0207/7          | R5, R16, R17, R18, R20            |
+1|  10k 1%     | R-US_0207/7          | R20                               |
 1|  22k        | R-US_0204/7          | R4                                |
 1|  68k        | R-US_0204/7          | R13                               |
-5|  100k       | R-US_0204/7          | R19, R22, R23, R28, R29           |
+1|  100k       | R-US_0204/7          | R19                               |
 
 **Step 1** Horizontally-mounted resistors. The orientation on these does not matter-- either lead can go in either hole, as long as the body of the resistor is on the right side of the board. The placements are sized such that you should be able to fold the leads of the resistor against the body at a right angle and have them just fit into the holes. It is fastest to insert a couple resistors at a time and flip the whole board over, resting the board on the resistors to hold them in place while you solder them and clip the extra leads off. You will have 4x 100k resistors and 4x 10k resistors left over to be used later.
 
@@ -80,8 +80,8 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 
 |Qty|Value     |Device                |Parts|
 |---|----------|----------------------|-----|
-5|  10k 1%     | R-US_0207          | R5, R16, R17, R18, R20            |
-5|  100k       | R-US_0204          | R19, R22, R23, R28, R29           |
+4|  10k 1%     | R-US_0207          | R5, R16, R17, R18                 |
+4|  100k       | R-US_0204          | R22, R23, R28, R29                |
 
 **Step 7** The leftover resistors from step 1 are installed now for each of the probe jacks. There isn't enough room on the PCB for the silkscreen for all the 100k resistors, so again populate all the resistors in the 100k block. Do not install 10k resistor R18 in the pit jack if using a thermocouple.
 
