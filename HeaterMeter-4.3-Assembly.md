@@ -23,6 +23,8 @@
 * Some sort of fan-attaching mechanism for your grill
 * Some sort of enclosure
 
+[![PartsList](https://lh3.googleusercontent.com/-EnKOoey8wcQ/V5uRz5z9-WI/AAAAAAAAJ0Q/K3_njaHM44AOf1hoZ8U7tK2Aq1P3hAGVQCCo/s640/HeaterMeter433Kit.png)](https://picasaweb.google.com/lh/photo/wZixL10-XPdK5YG-Mru0UdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+
 ## HeaterMeter PCB
 
 There are two circuit boards (PCBs) needed to assemble the full HeaterMeter which can be sourced from your choice of locations. These can be obtained either by finding someone who has extra (they're usually ordered in 3s and you probably only need one) or by ordering your own set. To order your own set, use any online PCB fab service which supports gerber files. [OSH Park](http://oshpark.com/) is the preferred online service for the U.S., due to their quick turnaround, impeccable output, friendly service, and reasonable prices. Just upload the "dorkbot" zip file to their service and pay them. You'll have boards in your hands in about two weeks.
