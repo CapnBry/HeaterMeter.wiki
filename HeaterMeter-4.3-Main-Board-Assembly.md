@@ -16,6 +16,8 @@ Do this to **all four edges** of the board to prevent any issues down the road. 
 
 The HeaterMeter v4.3 PCB has two sides but components only go on one side. The silkscreen outlines indicate the component footprints where they should placed, which is on the underside of the board (the side opposite the "HeaterMeter v4.3.3" text and boxy robot logo). The easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces.
 
+![BaseRender](http://heatermeter.com/devel/pcb/hm-4.3/base-bottom.png)
+
 ***
 
 |Qty|Value     |Device                |Parts|
@@ -83,7 +85,7 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 1|Pi|PINHD-2X13|JP1
 1|16MHz|RESONATORRESONATOR-PTH|Y1
 
-**Step 6** Again install these components in the listed order. The 5V regulator sub-board, 26 pin RaspberryPi connector, and the larger 3 pin orange blob 16MHz resonator. The orientation only matters on the 5V regulator.
+**Step 6** Again install these components in the listed order. The 5V regulator sub-board, 26 pin RaspberryPi connector, and the larger 3 pin orange blob 16MHz resonator. The orientation only matters on the 5V regulator. The Pi connector is placed on the same side as all the other components (where the silkscreen outline for it is)-- installing it on the solder side is a real super-happy-fun-party to try and correct.
 
 [![Step6](https://lh3.googleusercontent.com/-cpYed8T73AQ/V5p6Fv1xROI/AAAAAAAAJyw/mCbsXvWE-mURSyQumB0emgOwl06kRu6EgCCo/s640/DSC02208.JPG)](https://picasaweb.google.com/lh/photo/Ulp_0AIef_Uhx4nW1qJvO9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
