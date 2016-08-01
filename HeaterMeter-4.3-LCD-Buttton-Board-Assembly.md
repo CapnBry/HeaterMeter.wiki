@@ -1,6 +1,6 @@
 ## Hardware Assembly
 
-The HeaterMeter v4.3 LCD Backpack PCB has two sides and components are placed on both. The silkscreen outlines indicate the component footprints where they should placed. As with the main board, the easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces.
+The HeaterMeter v4.3 LCD Backpack PCB has two sides and components are placed on both. The silkscreen outlines indicate the component footprints where they should placed. As with the base board, the easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces.
 
 ### Bottom Side Assembly
 
@@ -44,7 +44,7 @@ Install the 16 pin shift register into its footprint. This part has a notch on o
 
 **Step 3** Break off 2x 5-pin segments from the **male pin** header strip. To make an accurate *snap*, grip the pin header with needlenose pliers with exactly 5 pins exposed and bend the plastic pin carrier to break off the required number of pins. These pins should be installed such that the small end of the header is inserted into the bottom side of the board, so the longer pins will extend away from the board. To get these to be soldered straight, **solder only one pin lightly**. Then hold the board in your hand, with your finger on the header and touch the soldering iron to the one pin you've soldered. While the solder is hot, wiggle the pins to get them installed at a perfect right angle to the PCB. Once the pins are properly placed, solder the remaining pins first, and then go back and retouch the first pin to assure a good solder joint.
 
-After installing the male pins on the LCD board, install the two 1x5 **female sockets** on the main board using the same method.
+After installing the male pins on the LCD board, install the two 1x5 **female sockets** on the base board using the same method.
 
 [![Step3](https://lh3.googleusercontent.com/-fXygpajnr_4/V5916FLynVI/AAAAAAAAJ3Q/cXuds-uIFaImmCJ9ZPX7CjS-pwe6GS51gCCo/s640/DSC02231.JPG)](https://picasaweb.google.com/lh/photo/RyMYiA99PM151YZU4yWrMdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
@@ -103,7 +103,7 @@ After soldering the pins to the LCD itself, solder them to the LCD/Button Board 
 
 ### Complete
 
-The HeaterMeter LCD/Button Board can now be mated to the Main Board followed by a throwing of confetti. As there is no polarization key on the headers, be careful to not install the LCD/Button Board upside down and that all 5 male pins are engaged in their female sockets on both sides.
+The HeaterMeter LCD/Button Board can now be mated to the Base Board followed by a throwing of confetti. As there is no polarization key on the headers, be careful to not install the LCD/Button Board upside down and that all 5 male pins are engaged in their female sockets on both sides.
 
 [![HeaterMeter Complete Top](https://lh3.googleusercontent.com/-cJwNyBJFvHQ/V59179v0zHI/AAAAAAAAJ3Q/epI0daPViK0jhUoROl4VySnnoZ_oHPFrACCo/s640/DSC02253.JPG)](https://picasaweb.google.com/lh/photo/0YsNuyD9AWgwGrfWdOpmstMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
