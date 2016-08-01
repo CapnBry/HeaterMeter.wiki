@@ -113,7 +113,7 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 2|  100u/10    | CPOL-USE2.5-5        | C5, C6                            |
 1|  47u/25     | CPOL-USE2.5-5        | C12                               |
 
-**Step 8** Power inductor and electrolytic capacitors. The inductor has no polarity, insert it in a haphazard manner. The capacitor "cans" have a line going down the side which indicates the negative side, the PCB has a teeny plus symbol to indicate the positive side. Use deductive reasoning to ascertain the correct orientation.
+**Step 8** Power inductor and electrolytic capacitors. The inductor has no polarity, insert it in a haphazard manner. The capacitor "cans" have a line going down the side which indicates the negative side, the PCB has a teeny plus symbol to indicate the positive side. Use deductive reasoning to ascertain the correct orientation. I know one of the 100u/10V capacitor's teeny plus symbol is hard to see. I am sorry! It slipped under the radar before the release boards were made. It installs in an opposite orientation than the other 3 capacitors.
 
 [![Step8](https://lh3.googleusercontent.com/-gBtmcH4Uy7Y/V5p6G8INswI/AAAAAAAAJyw/wjvZINL5TDE8zxfb4ZLNa0RBqBGw2n5ugCCo/s640/DSC02216.JPG)](https://picasaweb.google.com/lh/photo/rjJgV6Q0I8XaYnQ17Yegc9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
