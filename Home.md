@@ -14,7 +14,7 @@
     * HeaterMeter v4.3
       * [[HeaterMeter 4.3 Hardware]]
       * [[HeaterMeter 4.3 Assembly]]
-        * [[HeaterMeter 4.3 Main Board Assembly]]
+        * [[HeaterMeter 4.3 Base Board Assembly]]
         * [[HeaterMeter 4.3 LCD Buttton Board Assembly]]
     * [[HeaterMeter Probes]]
     * [[LinkMeter Hardware]]
