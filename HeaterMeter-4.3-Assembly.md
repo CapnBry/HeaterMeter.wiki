@@ -9,7 +9,7 @@
 
 [![PartsList](https://lh3.googleusercontent.com/-EnKOoey8wcQ/V5uRz5z9-WI/AAAAAAAAJ0Q/K3_njaHM44AOf1hoZ8U7tK2Aq1P3hAGVQCCo/s640/HeaterMeter433Kit.png)](https://picasaweb.google.com/lh/photo/wZixL10-XPdK5YG-Mru0UdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
-* Everything from the two Mouser projects [Base](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=73e9cd6ae8) and [LCD/Button](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=cbae2eb456) *$44*
+* Everything from the two Mouser projects [Base](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=73e9cd6ae8) and [LCD/Button](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=cbae2eb456) *$58*
 * A set of HeaterMeter v4.3 PCBs - see below *$19*
 * [12V 1A](http://www.amazon.com/s/ref=as_li_ss_tl?_encoding=UTF8&camp=1789&creative=390957&field-keywords=12v%20regulated%202.1mm&linkCode=ur2&rh=n%3A172282%2Ck%3A12v%20regulated%202.1mm&tag=httpcapnbrnet-20&url=search-alias%3Delectronics&linkId=DIH3GSYISX224HCY) (or greater) power adapter with 2.1mm barrel jack (tip positive) 
 * [[HeaterMeter Probes]] minimum 1, up to 4 *$10-15 ea*
