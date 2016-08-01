@@ -46,7 +46,7 @@ Install the 16 pin shift register into its footprint. This part has a notch on o
 
 After installing the male pins on the LCD board, install the two 1x5 **female sockets** on the main board using the same method.
 
-[![Step3](https://lh3.googleusercontent.com/-fXygpajnr_4/V5916FLynVI/AAAAAAAAJ3Q/cXuds-uIFaImmCJ9ZPX7CjS-pwe6GS51gCCo/s400/DSC02231.JPG)](https://picasaweb.google.com/lh/photo/RyMYiA99PM151YZU4yWrMdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step3](https://lh3.googleusercontent.com/-fXygpajnr_4/V5916FLynVI/AAAAAAAAJ3Q/cXuds-uIFaImmCJ9ZPX7CjS-pwe6GS51gCCo/s640/DSC02231.JPG)](https://picasaweb.google.com/lh/photo/RyMYiA99PM151YZU4yWrMdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
