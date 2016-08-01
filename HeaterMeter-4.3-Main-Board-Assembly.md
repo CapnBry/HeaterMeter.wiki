@@ -133,4 +133,4 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 
 ***
 
-The HeaterMeter base board is now complete. The board can be tested by installing the ATmega chip into the socket, attaching it to the Raspberry Pi and booting it, or continue to the LCD board assembly.
+The HeaterMeter base board is now complete. The board can be tested by installing the ATmega chip into the socket, attaching it to the Raspberry Pi and booting it, or continue to the [[HeaterMeter 4.3 LCD/Buttton Board Assembly]].
