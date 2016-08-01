@@ -45,5 +45,5 @@ There are two circuit boards (PCBs) needed to assemble the full HeaterMeter whic
 Due to the modular nature of the parts, the build instructions are separated into multiple steps. All photos are available in the [HeaterMeter v4.3 Assembly](https://picasaweb.google.com/115791887386052258127/6312492033408325457?authuser=0&feat=directlink) album.
 
 1. Thermocouple SMD assembly and testing
-1. [[HeaterMeter 4.3 Main Board Assembly]]
+1. [[HeaterMeter 4.3 Base Board Assembly]]
 1. [[HeaterMeter 4.3 LCD/Buttton Board Assembly]]
