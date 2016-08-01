@@ -2,14 +2,20 @@
     * [[PID Controller Theory]]
     * [[PID Tuning]]
 * [Photos](https://picasaweb.google.com/capnbry/HeaterMeter) (Picasa link)
-* Hardware
-    * [[HeaterMeter 4.2 Hardware]]
-    * [[HeaterMeter 4.2 Assembly]]
-      * [[Thermocouple Amplifier Testing]] (optional)
-      * [[Preparing LCD for v4.2 Installation]]
-      * [[Pi APlus Modifications]]
-      * [[Blower and Servo Wiring]]
-    * [[HeaterMeter 4.2 Case]]
+* Hardware - [[HeaterMeter v4.2 or v4.3]]?
+    * HeaterMeter v4.2
+      * [[HeaterMeter 4.2 Hardware]]
+      * [[HeaterMeter 4.2 Assembly]]
+        * [[Thermocouple Amplifier Testing]] (optional)
+        * [[Preparing LCD for v4.2 Installation]]
+        * [[Pi APlus Modifications]]
+        * [[Blower and Servo Wiring]]
+      * [[HeaterMeter 4.2 Case]]
+    * HeaterMeter v4.3
+      * [[HeaterMeter 4.3 Hardware]]
+      * [[HeaterMeter 4.3 Assembly]]
+        * [[HeaterMeter 4.3 Main Board Assembly]]
+        * [[HeaterMeter 4.3 LCD Buttton Board Assembly]]
     * [[HeaterMeter Probes]]
     * [[LinkMeter Hardware]]
     * [[Wireless Adapters]] (Wifi) for RapsberryPi
