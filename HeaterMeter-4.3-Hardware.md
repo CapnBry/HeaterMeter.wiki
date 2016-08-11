@@ -45,7 +45,7 @@ As a reminder, HeaterMeter refers to the ATmega (Arduino) based microcontroller 
 1|  8k2     |R-US_0204/7     | R9           |[Mouser](http://www.mouser.com/ProductDetail/Xicon/291-82-RC/?qs=hfBUfrVtuhEpRc5G5DICCw%3d%3d)
 1|  10k     |POTENTIOMETER   | R6           |[Mouser](http://www.mouser.com/Search/ProductDetail.aspx?R=T73YE103KT20virtualkey61330000virtualkey72-T70YE-10K) [DigiKey](http://www.digikey.com/product-detail/en/3362P-1-103LF/3362P-103LF-ND/1088412)
 1|  0.1u    |C-US025-025X050 | C10          |See above
-1|  74HC595N|74LS595N        | IC3          |[Mouser](http://www.mouser.com/Search/ProductDetail.aspx?R=SN74HC595Nvirtualkey59500000virtualkey595-SN74HC595N) [DigiKey](http://www.digikey.com/product-detail/en/SN74HC595N/296-1600-5-ND/277246)
+1|  74HC595N|74HC595N        | IC3          |[Mouser](http://www.mouser.com/Search/ProductDetail.aspx?R=SN74HC595Nvirtualkey59500000virtualkey595-SN74HC595N) [DigiKey](http://www.digikey.com/product-detail/en/SN74HC595N/296-1600-5-ND/277246)
 1|  BS170   |BS170           | Q4           |See above
 1|  LCD, LCD1M, LCD2M     |PINHD-1X16, 1X5 M    | J1, JP1, JP8|[Mouser](http://www.mouser.com/ProductDetail/FCI/68001-236HLF/?qs=sGAEpiMZZMtsLRyDR9nM14Vjyw4ze%252bjt57BsII4P7vM%3d)
 2|  LCD1F, LCD2F| PINHD-1X5 F   |  JP1, JP8     |5 Pin Female Header [Mouser](https://www.mouser.com/Search/ProductDetail.aspx?R=960105-6303-ARvirtualkey51750000virtualkey517-9601056303AR)                                                                                                        
