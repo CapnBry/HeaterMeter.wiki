@@ -26,7 +26,7 @@ The bottom of the LCD board is the side opposite the side with the "HeaterMeter 
 |Qty|Value     |Device                |Parts|
 |---|----------|----------------------|-----|
 1|  0.1u    |C-US025-025X050 | C10          |
-1|  74HC595N|74LS595N        | IC3          |
+1|  74HC595N|74HC595N        | IC3          |
 1|  BS170   |BS170           | Q4           |
 
 **Step 2** Start with the Ceramic capacitor. This small yellow blob also has no polarity, so its orientation does not matter. 
