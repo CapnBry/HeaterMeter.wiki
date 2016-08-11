@@ -7,7 +7,7 @@
 
 ## Parts
 
-[![PartsList](https://lh3.googleusercontent.com/-EnKOoey8wcQ/V5uRz5z9-WI/AAAAAAAAJ0Q/K3_njaHM44AOf1hoZ8U7tK2Aq1P3hAGVQCCo/s640/HeaterMeter433Kit.png)](https://picasaweb.google.com/lh/photo/wZixL10-XPdK5YG-Mru0UdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![PartsList](http://i.imgur.com/OqqLL94l.png)](http://imgur.com/OqqLL94)
 
 * Everything from the two Mouser projects [Base](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=73e9cd6ae8) and [LCD/Button](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=cbae2eb456) *$58*
 * A set of HeaterMeter v4.3 PCBs - see below *$19*
