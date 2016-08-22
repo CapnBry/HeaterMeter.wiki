@@ -7,7 +7,7 @@
 
 ## Parts
 
-[![PartsList](http://i.imgur.com/OqqLL94l.png)](http://imgur.com/OqqLL94)
+[![PartsList](http://i.imgur.com/XXC49A2l.png)](http://imgur.com/XXC49A2)
 
 * Everything from the two Mouser projects [Base](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=73e9cd6ae8) and [LCD/Button](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=cbae2eb456) *$58*
 * A set of HeaterMeter v4.3 PCBs - see below *$19*
