@@ -1,6 +1,4 @@
 ### Software TODO list
-* Add servo max ceil - A PID output % where the servo will be fully open. Allows servo to go to full before fan comes on. Would be nice to have a graph that shows where which will be active how much. Replaces "Servo Open/Close only" which would be "fully open at 1%"
-* Make servo pulse for 2 seconds if going to holdoff instead of just one (reports of servo not closing fully).
 * Can Flot color the lines via CSS? Will allow CSS overrides.
 * Add ability to upload custom background image via usercss page.
 * Output manual fan percentage instead of setpoint in serial stream?
@@ -31,6 +29,7 @@
     * Add legend
     * Ability to trim out data before start / after end
     * Put the graph data as static in the page?
+    * Copy entire heatermeter config snapshot when stashing
 * Graph
     * Ability to toggle between absolute time and relative time from start
     * Ability to save PNG from home screen
@@ -49,6 +48,7 @@
 * Alarms
     * Chrome To Phone / C2DM / GCM message
     * Elaped time notify
+    * Low fuel alarm - if not in startup mode and average output is greater than or equal to x% for y sec sound alarm.
 * Unknown probe Steinhart webui
 * Easier initial setup
     * Set initial wifi to AP mode. dnsmasq needs to run when in this configuration but not once in client mode. Can it switch automatically?
@@ -57,10 +57,11 @@
 * HeaterMeter configuration profiles. Defaults, A, B. Selectable from "Reset Config?" on HeaterMeter. A and B could be names?
 * Wifi Status LED
 * Remote node
-* Optimize LuCI node() generation to speed page loads and reduce memory usage
-    * Entire tree is generated on every page call, taking at least 300ms and peaking at 1.1MB of RAM per process
 * Periodic Email/SMS updates (every hour, etc) with current status
 * See who is connected to your HeaterMeter (netstat -an | grep :80 | grep ESTABLISHED) and be able to iptables ban someone. 
+* Web UI Rewrite
+  * Show Output total, and also a breakdown of Fan output / servo position
+  * Show an icon to indicate an alarm is active on that probe. Maybe a grayed alarm icon for each probe which can launch the alarm setting dialog for that probe.
 
 ### HeaterMeter LIVE
 * Integration into webui a place to "register" your HeaterMeter. Optional Country/Postal Code
