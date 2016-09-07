@@ -18,7 +18,7 @@ The bottom of the LCD board is the side opposite the side with the "HeaterMeter 
 1|  3k9     |R-US_0204/7     | R2           |
 1|  8k2     |R-US_0204/7     | R9           |
 
-**Step 1** All resistors. The orientation on these does not matter-- either lead can go in either hole, as long as the body of the resistor is on the right side of the board. The placements are sized such that you should be able to fold the leads of the resistor against the body at a right angle and have them just fit into the holes. It is fastest to insert a couple resistors at a time and flip the whole board over, resting the board on the resistors to hold them in place while you solder them and clip the extra leads off. 
+**Step 1** All resistors. The orientation on these does not matter-- either lead can go in either hole, as long as the body of the resistor is on the right side of the board. The placements are sized such that you should be able to fold the leads of the resistor against the body at a right angle and have them just fit into the holes. It is fastest to insert a couple resistors at a time and flip the whole board over, resting the board on the resistors to hold them in place while you solder them and clip the extra leads off. Note: you will not find the R12 mark on the PCB but it is located right above the R10.
 
 [![Step1](https://lh3.googleusercontent.com/-v3O_FkY7WNM/V5915LsIZtI/AAAAAAAAJ3Q/J1vplVbTmCEge7yxLaxjqZQpwGPeZoWTgCCo/s640/DSC02224.JPG)](https://picasaweb.google.com/lh/photo/wyCsxcy3gX4RjZg0HSLsOdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 ***
