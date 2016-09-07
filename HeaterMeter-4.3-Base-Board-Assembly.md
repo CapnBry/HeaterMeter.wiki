@@ -96,7 +96,7 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 4|  10k 1%     | R-US_0207          | R5, R16, R17, R18                 |
 4|  100k       | R-US_0204          | R22, R23, R28, R29                |
 
-**Step 7** The leftover resistors from step 1 are installed now for each of the probe jacks. There isn't enough room on the PCB for the silkscreen for all the 100k resistors, so again populate all the resistors in the 100k block. Do not install 10k resistor R18, and the 100k resistor R29 in the pit jack if using a thermocouple.
+**Step 7** The leftover resistors from step 1 are installed now for each of the probe jacks. There isn't enough room on the PCB for the silkscreen for all the 100k resistors, so again populate all the resistors in the 100k block. Do not install 10k resistor R18, in the pit jack if using a thermocouple (but do install the 100k, however it is missing in one of the photos below)
 
 [![Step7](https://lh3.googleusercontent.com/-SFJW-TcGjYM/V5p6F989b4I/AAAAAAAAJyw/vwbxDUXJut4TM9Ii5fzPz4QJtWyKHf5yQCCo/s640/DSC02211.JPG)](https://picasaweb.google.com/lh/photo/y8EY-JUY8tInXNTqqqYB4dMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
