@@ -28,6 +28,7 @@
     * [[Heatermeter Operation]]
     * [[LinkMeter Home]] A guide to what the heck you are looking at
     * [[Configuration WebUI Documentation]] Description of some HeaterMeter parameters
+    * [[Pit Probe Placement]]
     * [[Alarm Script Recipes]] Some example scripts for alarm recipes
     * [[URLs and Commands]] List of all supported commands
       * [[Accessing Raw Data Remotely]]
