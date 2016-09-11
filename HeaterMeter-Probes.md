@@ -65,6 +65,20 @@ If you already have ET-732 probes, you can use them, but because of the problems
  * Food Probe [Amazon](https://www.amazon.com/dp/B00684ZYNK/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00684ZYNK&adid=061W9X7NN6KRC8XK1DXX&) [Maverick](http://maverickhousewares.bigcartel.com/product/et-732-food-probe)
  * Smoker Probe [Amazon](https://www.amazon.com/dp/B006XLWL7K/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B006XLWL7K&adid=18BES922G0WB0PVSCJN0&) [Maverick](http://maverickhousewares.bigcartel.com/product/et-732-smoker-probe)
 
+## Maverick ET-735
+
+**Acceptable**
+
+These probes come with the ET-735 Bluetooth Thermometer. Like the ET-723 probes, the 2.5mm connectors on these probes are slightly longer than the ET-72/73 and when inserted into the HeaterMeter jacks, can be pushed in too far and lose their connection. This can be avoided by cutting a 1/16" length of tubing and putting it on the connector, or using a small rubber grommet or washer.
+
+  * High Heat 3ft length, rated to 716F maximum temperature.
+
+The response curve of these probes bottoms out around room temperature when used with the standard 10kohm HeaterMeter resistance. To get more usable range, replace the standard 10k 1% resistors with 22k or even 47k 1% tolerance resistors.
+
+If you already have ET-735 probes, you can use them, but because of the problems listed above, they are not recommended for new purchases.
+
+* Food Probe [Amazon](https://www.amazon.com/gp/product/B00WGUFITK/ref=as_li_ss_tl?ie=UTF8&psc=1&linkCode=ll1&tag=httpcapnbrnet-20&linkId=ce5328c10f09c6d371481dfd49a2cdf8)
+
 ## IKEA Fantast
 
 **Not recommended**
