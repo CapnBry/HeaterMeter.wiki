@@ -39,10 +39,10 @@ As a reminder, HeaterMeter refers to the ATmega (Arduino) based microcontroller 
 |---|----------|----------------------|-----|----|
 2|  220     |R-US_0204/7     | R12, R15|[Mouser](http://www.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkey291-220-RC) [DigiKey](http://www.digikey.com/product-detail/en/CF14JT390R/CF14JT390RCT-ND/1830340)
 1|  1k      |R-US_0204/7     | R10          |See above
-1|  1k2     |R-US_0204/7     | R8           |[Mouser](http://www.mouser.com/ProductDetail/Xicon/291-12K-RC/?qs=sGAEpiMZZMu61qfTUdNhGzmcydQ1pJoa8vv7tbu1P6w%3d)
-1|  1k8     |R-US_0204/7     | R11          |[Mouser](http://www.mouser.com/ProductDetail/Xicon/291-18-RC/?qs=tZuyTH1srTr%252b3mSLL5ed0A%3d%3d)
-1|  3k9     |R-US_0204/7     | R2           |[Mouser](http://www.mouser.com/ProductDetail/Xicon/291-39-RC/?qs=g%252bmt%252bTSz0lYfQsKTnzZMRA%3d%3d)
-1|  8k2     |R-US_0204/7     | R9           |[Mouser](http://www.mouser.com/ProductDetail/Xicon/291-82-RC/?qs=hfBUfrVtuhEpRc5G5DICCw%3d%3d)
+1|  1k2     |R-US_0204/7     | R8           |[Mouser](https://www.mouser.com/Search/ProductDetail.aspx?R=291-1.2K-RCvirtualkey21980000virtualkey291-1.2K-RC)
+1|  1k8     |R-US_0204/7     | R11          |[Mouser](https://www.mouser.com/Search/ProductDetail.aspx?R=291-1.8K-RCvirtualkey21980000virtualkey291-1.8K-RC)
+1|  3k9     |R-US_0204/7     | R2           |[Mouser](https://www.mouser.com/Search/ProductDetail.aspx?R=291-3.9K-RCvirtualkey21980000virtualkey291-3.9K-RC)
+1|  8k2     |R-US_0204/7     | R9           |[Mouser](https://www.mouser.com/Search/ProductDetail.aspx?R=291-8.2K-RCvirtualkey21980000virtualkey291-8.2K-RC)
 1|  10k     |POTENTIOMETER   | R6           |[Mouser](http://www.mouser.com/Search/ProductDetail.aspx?R=T73YE103KT20virtualkey61330000virtualkey72-T70YE-10K) [DigiKey](http://www.digikey.com/product-detail/en/3362P-1-103LF/3362P-103LF-ND/1088412)
 1|  0.1u    |C-US025-025X050 | C10          |See above
 1|  74HC595N|74HC595N        | IC3          |[Mouser](http://www.mouser.com/Search/ProductDetail.aspx?R=SN74HC595Nvirtualkey59500000virtualkey595-SN74HC595N) [DigiKey](http://www.digikey.com/product-detail/en/SN74HC595N/296-1600-5-ND/277246)
