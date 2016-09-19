@@ -49,7 +49,7 @@ As a reminder, HeaterMeter refers to the ATmega (Arduino) based microcontroller 
 1|  BS170   |BS170           | Q4           |See above
 1|  LCD, LCD1M, LCD2M     |PINHD-1X16, 1X5 M    | J1, JP1, JP8|[Mouser](http://www.mouser.com/ProductDetail/FCI/68001-236HLF/?qs=sGAEpiMZZMtsLRyDR9nM14Vjyw4ze%252bjt57BsII4P7vM%3d)
 2|  LCD1F, LCD2F| PINHD-1X5 F   |  JP1, JP8     |5 Pin Female Header [Mouser](https://www.mouser.com/Search/ProductDetail.aspx?R=960105-6303-ARvirtualkey51750000virtualkey517-9601056303AR)                                                                                                        
-1|  BUTTONS |TACTILE-12MM    | S1, S2, S3, S4|[Mouser](http://www.mouser.com/ProductDetail/CK-Components/PTS125SM85-2-LFS/?qs=sGAEpiMZZMsgGjVA3toVBO5RbLO2OcOLbrsFSQPX4ZY%3d)                                            
+4|  BUTTONS |TACTILE-12MM    | S1, S2, S3, S4|[Mouser](http://www.mouser.com/ProductDetail/CK-Components/PTS125SM85-2-LFS/?qs=sGAEpiMZZMsgGjVA3toVBO5RbLO2OcOLbrsFSQPX4ZY%3d)                                            
 1|  RED,YEL,GRN |LED3MM      | LED1, LED2, LED3 (any ~3mm LED, any colors you want)|[MouserR](http://www.mouser.com/ProductDetail/Kingbright/WP710A10SRD-E/?qs=sGAEpiMZZMs4quMj8r4lmsjEjMC4bfpUeUpboelRnWU%3d) [MouserY](http://www.mouser.com/ProductDetail/Kingbright/WP710A10SYD/?qs=sGAEpiMZZMs4quMj8r4lmsjEjMC4bfpUUbW71NEUWBk%3d) [MouserG](http://www.mouser.com/ProductDetail/Kingbright/WP710A10SGD/?qs=sGAEpiMZZMs4quMj8r4lmsjEjMC4bfpUWqs%252bGoI7SdI%3d) [MouserGAlt](http://www.mouser.com/ProductDetail/Kingbright/WP710A10GT/?qs=%2fha2pyFaduiSDnyyF%252bbBg7Q2NRL8uxAN9NekbnvC4Frh1v2fcaLdHw%3d%3d)
 1|  LCD     |NEWHAVENLCD     |  LCD          |[[LCD Color Gallery]]
 
