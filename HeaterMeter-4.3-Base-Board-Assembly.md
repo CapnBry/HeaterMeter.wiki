@@ -59,7 +59,7 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 |---|----------|----------------------|-----|
 2|  LCD1F, LCD2F| PINHD-1X5 F   |  JP1, JP8     |
 
-**Step 4** Female LCD/Button board connectors. If assembling a full HeaterMeter with the LCD/Button board, now is a good time to install the 1x5 female pin headers on the Base board. They are installed **on the opposite side of the board compared to all of these components**. Note that in the photos for steps 5-10 do not show these populated, as the order of the instructions has changed slightly to ease assembly.
+**Step 4** Female LCD/Button board connectors. If assembling a full HeaterMeter with the LCD/Button board, now is a good time to install the 1x5 female pin headers on the base board. They are installed **on the opposite side of the board compared to all of these components**. Note that the photos for steps 5-10 do not show these populated, as the order of the instructions has changed slightly to ease assembly.
 
 [![Step4](https://lh3.googleusercontent.com/-fXygpajnr_4/V5916FLynVI/AAAAAAAAJ3Q/cXuds-uIFaImmCJ9ZPX7CjS-pwe6GS51gCCo/s640/DSC02231.JPG)](https://picasaweb.google.com/lh/photo/RyMYiA99PM151YZU4yWrMdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
