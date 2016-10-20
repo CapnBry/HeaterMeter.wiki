@@ -55,6 +55,12 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 
 ***
 
+**Step 4** Female LCD/Button board connectors. If assembling a full HeaterMeter with the LCD/Button board, now is a good time to install the 1x5 female pin headers on the Base board. They are installed **on the opposite side of the board compared to all of these components**. Note that in the photos for steps 5-10 do not show these populated, as the order of the instructions has changed slightly to ease assembly.
+
+[![Step4](https://lh3.googleusercontent.com/-fXygpajnr_4/V5916FLynVI/AAAAAAAAJ3Q/cXuds-uIFaImmCJ9ZPX7CjS-pwe6GS51gCCo/s640/DSC02231.JPG)](https://picasaweb.google.com/lh/photo/RyMYiA99PM151YZU4yWrMdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+
+***
+
 |Qty|Value     |Device                |Parts|
 |---|----------|----------------------|-----|
 1|  FQU11P06TU | MOSFET-P             | Q3                                |
@@ -62,9 +68,9 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 1|PCC-SMP|PCC-SMP-K|J4|
 1|ALARM|SPEAKER/AL11P|SP1|
 
-**Step 4** Install these parts in the order listed above. The power MOSFET Q3's leads can be easily formed to the right dimensions by simply inserting it into its hole then bending it down into position. Soldering the tab of the MOSFET to the PCB is not required for the standard blower. Then, install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328P chip into socket IC2 at this time. If assembling a HeaterMeter with a thermocouple, install the thermocouple jack and copper support strap. The alarm speaker can then be installed in any orientation.
+**Step 5** Install these parts in the order listed above. The power MOSFET Q3's leads can be easily formed to the right dimensions by simply inserting it into its hole then bending it down into position. Soldering the tab of the MOSFET to the PCB is not required for the standard blower. Then, install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328P chip into socket IC2 at this time. If assembling a HeaterMeter with a thermocouple, install the thermocouple jack and copper support strap. The alarm speaker can then be installed in any orientation.
 
-[![Step4](https://lh3.googleusercontent.com/-iz3JPaoVq4o/V5p6E_fhpvI/AAAAAAAAJyw/FxlLbM1RZjMD7bmkIycT-pJ8RN5AoI4NwCCo/s640/DSC02205.JPG)](https://picasaweb.google.com/lh/photo/gndQ1uixsmyoIieT05TKI9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step5](https://lh3.googleusercontent.com/-iz3JPaoVq4o/V5p6E_fhpvI/AAAAAAAAJyw/FxlLbM1RZjMD7bmkIycT-pJ8RN5AoI4NwCCo/s640/DSC02205.JPG)](https://picasaweb.google.com/lh/photo/gndQ1uixsmyoIieT05TKI9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
@@ -73,9 +79,9 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 3|BS170|BS170|Q1, Q2, Q5
 1|MCP1700-33|MCP1700-33|IC4
 
-**Step 5** Signal MOSFETs and 3.3V regulator. These are the pieces that look like tiny black water towers with 3 legs. Bend the center lead back at a right angle to the body and then bend it down using your needle nose pliers. The flat front of these devices should be matched to the flat front on the silkscreen of the PCB.
+**Step 6** Signal MOSFETs and 3.3V regulator. These are the pieces that look like tiny black water towers with 3 legs. Bend the center lead back at a right angle to the body and then bend it down using your needle nose pliers. The flat front of these devices should be matched to the flat front on the silkscreen of the PCB.
 
-[![Step5](https://lh3.googleusercontent.com/-95tmDbkTpSg/V5p6FOb5xqI/AAAAAAAAJyw/pt0dYDEaagYQ9UA5z87sABslRWJyzAMUwCCo/s640/DSC02207.JPG)](https://picasaweb.google.com/lh/photo/Ab4H2j51hK_VeF74US9RHdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step6](https://lh3.googleusercontent.com/-95tmDbkTpSg/V5p6FOb5xqI/AAAAAAAAJyw/pt0dYDEaagYQ9UA5z87sABslRWJyzAMUwCCo/s640/DSC02207.JPG)](https://picasaweb.google.com/lh/photo/Ab4H2j51hK_VeF74US9RHdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
@@ -85,9 +91,9 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 1|Pi|PINHD-2X13|JP1
 1|16MHz|RESONATORRESONATOR-PTH|Y1
 
-**Step 6** Again install these components in the listed order. The 5V regulator sub-board, 26 pin RaspberryPi connector, and the larger 3 pin orange blob 16MHz resonator. The orientation only matters on the 5V regulator. The Pi connector is placed on the same side as all the other components (where the silkscreen outline for it is)-- installing it on the solder side is a real super-happy-fun-party to try and correct.
+**Step 7** Again install these components in the listed order. The 5V regulator sub-board, 26 pin RaspberryPi connector, and the larger 3 pin orange blob 16MHz resonator. The orientation only matters on the 5V regulator. The Pi connector is placed on the same side as all the other components (where the silkscreen outline for it is)-- installing it on the solder side is a real super-happy-fun-party to try and correct.
 
-[![Step6](https://lh3.googleusercontent.com/-cpYed8T73AQ/V5p6Fv1xROI/AAAAAAAAJyw/mCbsXvWE-mURSyQumB0emgOwl06kRu6EgCCo/s640/DSC02208.JPG)](https://picasaweb.google.com/lh/photo/Ulp_0AIef_Uhx4nW1qJvO9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step7](https://lh3.googleusercontent.com/-cpYed8T73AQ/V5p6Fv1xROI/AAAAAAAAJyw/mCbsXvWE-mURSyQumB0emgOwl06kRu6EgCCo/s640/DSC02208.JPG)](https://picasaweb.google.com/lh/photo/Ulp_0AIef_Uhx4nW1qJvO9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
@@ -96,13 +102,13 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 4|  10k 1%     | R-US_0207          | R5, R16, R17, R18                 |
 4|  100k       | R-US_0204          | R22, R23, R28, R29                |
 
-**Step 7** The leftover resistors from step 1 are installed now for each of the probe jacks. There isn't enough room on the PCB for the silkscreen for all the 100k resistors, so again populate all the resistors in the 100k block. Do not install 10k resistor R18, in the pit jack if using a thermocouple (but do install the 100k, however it is missing in one of the photos below)
+**Step 8** The leftover resistors from step 1 are installed now for each of the probe jacks. There isn't enough room on the PCB for the silkscreen for all the 100k resistors, so again populate all the resistors in the 100k block. Do not install 10k resistor R18, in the pit jack if using a thermocouple (but do install the 100k, however it is missing in one of the photos below)
 
-[![Step7](https://lh3.googleusercontent.com/-SFJW-TcGjYM/V5p6F989b4I/AAAAAAAAJyw/vwbxDUXJut4TM9Ii5fzPz4QJtWyKHf5yQCCo/s640/DSC02211.JPG)](https://picasaweb.google.com/lh/photo/y8EY-JUY8tInXNTqqqYB4dMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step8](https://lh3.googleusercontent.com/-SFJW-TcGjYM/V5p6F989b4I/AAAAAAAAJyw/vwbxDUXJut4TM9Ii5fzPz4QJtWyKHf5yQCCo/s640/DSC02211.JPG)](https://picasaweb.google.com/lh/photo/y8EY-JUY8tInXNTqqqYB4dMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
-[![Step7-TC](https://lh3.googleusercontent.com/-sEBeDRuEqRg/V5p6Gk8cd4I/AAAAAAAAJyw/IHjW3OENkZEy3W9xVmp9j88fxXR3m45AACCo/s640/DSC02213.JPG)](https://picasaweb.google.com/lh/photo/dz7uQLZpgu_gBT4uFnTrDtMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step8-TC](https://lh3.googleusercontent.com/-sEBeDRuEqRg/V5p6Gk8cd4I/AAAAAAAAJyw/IHjW3OENkZEy3W9xVmp9j88fxXR3m45AACCo/s640/DSC02213.JPG)](https://picasaweb.google.com/lh/photo/dz7uQLZpgu_gBT4uFnTrDtMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
-[![Step7-R](https://lh3.googleusercontent.com/-Rj1TGzRRooo/V5p6Tnhp3MI/AAAAAAAAJyw/ZbQ5UqDQOIQ3-JIrFlO6v1kbzLuiPXb1QCCo/s640/DSC02197.JPG)](https://picasaweb.google.com/lh/photo/o0Gyj6oseglJgaMBpi8th9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step8-R](https://lh3.googleusercontent.com/-Rj1TGzRRooo/V5p6Tnhp3MI/AAAAAAAAJyw/ZbQ5UqDQOIQ3-JIrFlO6v1kbzLuiPXb1QCCo/s640/DSC02197.JPG)](https://picasaweb.google.com/lh/photo/o0Gyj6oseglJgaMBpi8th9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
@@ -113,9 +119,9 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 2|  100u/10    | CPOL-USE2.5-5        | C5, C6                            |
 1|  47u/25     | CPOL-USE2.5-5        | C12                               |
 
-**Step 8** Power inductor and electrolytic capacitors. The inductor has no polarity, insert it in a haphazard manner. The capacitor "cans" have a line going down the side which indicates the negative side, the PCB has a teeny plus symbol to indicate the positive side. Use deductive reasoning to ascertain the correct orientation. I know one of the 100u/10V capacitor's teeny plus symbol is hard to see. I am sorry! It slipped under the radar before the release boards were made. It installs in an opposite orientation than the other 3 capacitors.
+**Step 9** Power inductor and electrolytic capacitors. The inductor has no polarity, insert it in a haphazard manner. The capacitor "cans" have a line going down the side which indicates the negative side, the PCB has a teeny plus symbol to indicate the positive side. Use deductive reasoning to ascertain the correct orientation. I know one of the 100u/10V capacitor's teeny plus symbol is hard to see. I am sorry! It slipped under the radar before the release boards were made. It installs in an opposite orientation than the other 3 capacitors.
 
-[![Step8](https://lh3.googleusercontent.com/-gBtmcH4Uy7Y/V5p6G8INswI/AAAAAAAAJyw/wjvZINL5TDE8zxfb4ZLNa0RBqBGw2n5ugCCo/s640/DSC02216.JPG)](https://picasaweb.google.com/lh/photo/rjJgV6Q0I8XaYnQ17Yegc9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step9](https://lh3.googleusercontent.com/-gBtmcH4Uy7Y/V5p6G8INswI/AAAAAAAAJyw/wjvZINL5TDE8zxfb4ZLNa0RBqBGw2n5ugCCo/s640/DSC02216.JPG)](https://picasaweb.google.com/lh/photo/rjJgV6Q0I8XaYnQ17Yegc9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
@@ -125,11 +131,11 @@ The HeaterMeter v4.3 PCB has two sides but components only go on one side. The s
 1-4|Probes|AUDIO-MONO|JP3, JP4, JP5, JP6|
 1|  RJ45-8     | RJ45-8               | JP2                               |
 
-**Step 9** Rounding out the bottom-side assembly are the remaining I/O jacks. You're in the home stretch now. Do not install JP3 if creating a thermocouple variant.
+**Step 10** Rounding out the bottom-side assembly are the remaining I/O jacks. You're in the home stretch now. Do not install JP3 if creating a thermocouple variant.
 
-[![Step9](https://lh3.googleusercontent.com/-5r958WiyMhU/V5p6HNW0zyI/AAAAAAAAJyw/zNllVfjjJRAxHxM633ATBfSlcU2YSCLGgCCo/s640/DSC02219.JPG)](https://picasaweb.google.com/lh/photo/DmmQ6qW56PWj2vpAZYWtIdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step10](https://lh3.googleusercontent.com/-5r958WiyMhU/V5p6HNW0zyI/AAAAAAAAJyw/zNllVfjjJRAxHxM633ATBfSlcU2YSCLGgCCo/s640/DSC02219.JPG)](https://picasaweb.google.com/lh/photo/DmmQ6qW56PWj2vpAZYWtIdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
-[![Step9-2](https://lh3.googleusercontent.com/-jU2MSWxeQgE/V5p6HSH96bI/AAAAAAAAJyw/L6LzJgB_F2QRnj0rWFJSZgWvxGAiYtoLwCCo/s640/DSC02223.JPG)](https://picasaweb.google.com/lh/photo/VrlzuYNf1z90aKrmfsVdqdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[![Step10-2](https://lh3.googleusercontent.com/-jU2MSWxeQgE/V5p6HSH96bI/AAAAAAAAJyw/L6LzJgB_F2QRnj0rWFJSZgWvxGAiYtoLwCCo/s640/DSC02223.JPG)](https://picasaweb.google.com/lh/photo/VrlzuYNf1z90aKrmfsVdqdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
 
