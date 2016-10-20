@@ -9,13 +9,13 @@
         * [[Thermocouple Amplifier Testing]] (optional)
         * [[Preparing LCD for v4.2 Installation]]
         * [[Pi APlus Modifications]]
-        * [[Blower and Servo Wiring]]
       * [[HeaterMeter 4.2 Case]]
     * HeaterMeter v4.3
       * [[HeaterMeter 4.3 Hardware]]
       * [[HeaterMeter 4.3 Assembly]]
         * [[HeaterMeter 4.3 Base Board Assembly]]
         * [[HeaterMeter 4.3 LCD Buttton Board Assembly]]
+    * [[Blower and Servo Wiring]]
     * [[HeaterMeter Probes]]
     * [[LinkMeter Hardware]]
     * [[Wireless Adapters]] (Wifi) for RapsberryPi
