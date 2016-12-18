@@ -1,9 +1,9 @@
 ## Software Installation
 
 
-**Raspberry Pi 2 and 3 Users:** Use the ZIP files found in the [snapshots](http://heatermeter.com/devel/snapshots/bcm2708/) folder
+**Raspberry Pi 2 and 3 Users:** Download the the ZIP file found in the [snapshots](http://heatermeter.com/devel/snapshots/bcm2708/) folder
 
-**All other Raspberry Pi Models:** Download and unzip [the OpenWrt firmware image (ZIP file)](http://heatermeter.com/devel/release/bcm2708/13/) (v13)
+**All other Raspberry Pi Models:** Download the [the OpenWrt firmware image (ZIP file)](http://heatermeter.com/devel/release/bcm2708/13/) (v13)
 
 * **Instructions for Windows**:  
  Download and unzip [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download?source=files) (binary)
