@@ -32,7 +32,7 @@
 
 ## LinkMeter v14 and above
 
-### Broadcomm (brcmfmac) Tested
+### Broadcom (brcmfmac) Tested
 
 * Raspberry Pi 3 integrated wifi module (bcm4334)
 
