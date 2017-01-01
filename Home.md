@@ -1,7 +1,7 @@
 * [[An Introduction to LinkMeter / HeaterMeter]]
     * [[PID Controller Theory]]
     * [[PID Tuning]]
-* [Photos](https://picasaweb.google.com/capnbry/HeaterMeter) (Picasa link)
+* [Photos](https://goo.gl/photos/VPKHQrnEkU4hFS8N8) (Google Photos link)
 * Hardware - [[HeaterMeter v4.2 or v4.3]]?
     * HeaterMeter v4.2
       * [[HeaterMeter 4.2 Hardware]]
