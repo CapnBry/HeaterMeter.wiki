@@ -50,7 +50,7 @@ If building the Thermocouple Pit Probe variant of the HeaterMeter, the surface m
 
 ## Hardware Assembly
 
-The HeaterMeter v4.2 PCB has two sides and components go on both sides. The silkscreen outlines indicate on which side components should be placed, but in general most of the components go on the underside of the board. The easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces. 
+[HeaterMeter v4.2 Assembly](https://goo.gl/photos/KGEHTFFZjqyxaV2P8) photo album. The HeaterMeter v4.2 PCB has two sides and components go on both sides. The silkscreen outlines indicate on which side components should be placed, but in general most of the components go on the underside of the board. The easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces. 
 
 |Qty|Value     |Device                |Parts|
 |---|----------|----------------------|-----|
