@@ -14,13 +14,14 @@
 * [12V 1A](http://www.amazon.com/s/ref=as_li_ss_tl?_encoding=UTF8&camp=1789&creative=390957&field-keywords=12v%20regulated%202.1mm&linkCode=ur2&rh=n%3A172282%2Ck%3A12v%20regulated%202.1mm&tag=httpcapnbrnet-20&url=search-alias%3Delectronics&linkId=DIH3GSYISX224HCY) (or greater) power adapter with 2.1mm barrel jack (tip positive) 
 * [[HeaterMeter Probes]] minimum 1, up to 4 *$10-15 ea*
 * [RaspberryPi](http://www.raspberrypi.org/)
-  * Zero (no Ethernet, needs USB adapter for wifi) *$5*. These exist nowhere.
+  * Zero (no Ethernet, needs USB adapter for wifi) *$5* if you can find one.
   * Model A+ (no Ethernet) *$25*, or more accurately [closer to $33](https://www.amazon.com/Raspberry-PI-Model-A-256M/dp/B01CEATZTU/ref=as_li_ss_tl?ie=UTF8&qid=1468272135&sr=8-3&keywords=raspberry+pi+model+A+&linkCode=ll1&tag=httpcapnbrnet-20&linkId=5ebd85b16637b4d81ce0d1655085843b) shipped
-  * Model B+ (with Wired Ethernet) *$35*, usually [closer to $50] (https://www.amazon.com/Raspberry-Pi-Model-512MB-Computer/dp/B00LPESRUK/ref=as_li_ss_tl?ie=UTF8&qid=1468272173&sr=8-3&keywords=raspberry+pi+model+B+&linkCode=ll1&tag=httpcapnbrnet-20&linkId=54cf30462d1129ff09dcf5a3b40b00e3) shipped
-  * Model 2 B (Not supported by software yet)
-  * Model 3 B (Supported only by the [snapshot firmware](http://heatermeter.com/devel/snapshots/bcm2708/) currently)
+  * Model B+ (with Wired Ethernet) *$35*, usually [closer to $50](https://www.amazon.com/Raspberry-Pi-Model-512MB-Computer/dp/B00LPESRUK/ref=as_li_ss_tl?ie=UTF8&qid=1468272173&sr=8-3&keywords=raspberry+pi+model+B+&linkCode=ll1&tag=httpcapnbrnet-20&linkId=54cf30462d1129ff09dcf5a3b40b00e3) shipped
+  * Model 2 B (with Ethernet, Supported only by the [snapshot firmware](http://heatermeter.com/devel/snapshots/bcm2708/) ) [$38 shipped](http://amzn.to/2oIbvgY) 
+  * Model 3 B (Wifi/Ethernet Supported only by the [snapshot firmware](http://heatermeter.com/devel/snapshots/bcm2708/) ) [$39 shipped](http://amzn.to/2nK4JGN)
+  * Model Zero W (with Wifi, Supported only by the [snapshot firmware](http://heatermeter.com/devel/snapshots/bcm2708/) ) *$10*
 * Micro sized SD card (not miniSD or full sized) 128MB or larger ([Raspberry Pi SD Compatibility](http://www.raspberry-pi.co.uk/2012/06/07/compatible-sd-cards/))
-* A [[supported WiFi Adapter|Wireless Adapters]]
+* A [[supported WiFi Adapter|Wireless Adapters]] (Pi 3 and Zero W include built-in adapters)
 * Phone or Ethernet cable you won't mind cutting an end off of
 * Some sort of fan-attaching mechanism for your grill
 * Some sort of enclosure
