@@ -1,4 +1,5 @@
 ### Software TODO list
+* Add time autosync on login for people working without an internet connection
 * Can Flot color the lines via CSS? Will allow CSS overrides.
 * Add ability to upload custom background image via usercss page.
 * Output manual fan percentage instead of setpoint in serial stream?
