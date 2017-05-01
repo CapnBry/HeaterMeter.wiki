@@ -2,6 +2,28 @@ HeaterMeter uses resistive thermistor-based probes due to their availability and
 
 Use the [Probe Range Comparison Tool](http://capnbry.net/linkmeter/adctherm/) to compare ranges of the probe types. The standard HeaterMeter build uses 10000 (10k) ohm resist.
 
+## Thermoworks Pro-Series
+
+**Highly Recommended**
+
+Thermoworks Pro-Series probes for their ChefAlarm system work well, and respond faster than ET-72/73 due to their smaller probe tips. Note these are thermistor-based probes, and not the high-precision Thermoworks thermocouple-based design. These probes are well built with better moisture resistance, spring strain relief, and larger temperature range too.
+  * Cable length: 47 inches
+  * Maximum working temperature: 644F
+  * Maximum cable temperature: 700F
+  * [Isolated](https://github.com/CapnBry/HeaterMeter/wiki/HeaterMeter-Probes#isolated-vs-non-isolated-probes) probes (not specified but verified in testing, subject to change)
+  * **6 month warranty**
+
+![](http://i.imgur.com/eMb3xMK.png)
+
+Recommended HeaterMeter resistance: 10k ohm (standard)
+
+  * **Models all available from [Thermoworks](http://www.thermoworks.com/Handheld-Probes/Probes/Pro-Series?tw=HEATERMETER)**
+  * [TX-1001X-OP](http://www.thermoworks.com/TX-1001X-OP?tw=HEATERMETER) 6-inch right angle probe [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1100-chefalarm-penetration-probe.html)
+  * [TX-1002X-NP](http://www.thermoworks.com/TX-1002X-NP?tw=HEATERMETER) waterproof needle probe (500F max cable temperature) [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1101-mini-needle-probe-for-chefalarm.html)
+  * [TX-1003X-AP](http://www.thermoworks.com/TX-1003X-AP?tw=HEATERMETER) air probe with grate clip [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1186-dot-oven-probe-and-clip.html)
+  * [TX-1004X-SP](http://www.thermoworks.com/TX-1004X-SP?tw=HEATERMETER) 4-inch straight probe [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1175-penetration-probe-for-dot-or-chefalarm.html)
+  * [TX-1005X-12](http://www.thermoworks.com/TX-1005X-12?tw=HEATERMETER) 12-inch straight probe
+
 ## Maverick ET-72/73
 
 Labeled as
@@ -24,26 +46,6 @@ Recommended HeaterMeter resistance: 10kohm (standard)
  * Standard Smoker Probe [Maverick](http://www.maverickhousewares.com/parts/et-73-smoker-probe)
  * High Heat Food Probe [Maverick](http://www.maverickhousewares.com/parts/et-7273-high-heat-6ft-food-probe)
  * Standard Food Probe [Amazon](https://www.amazon.com/dp/B00B8NBL2O/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00B8NBL2O&adid=0NBFHY6JQDTCA1J3XBQ6&) [Maverick](http://www.maverickhousewares.com/parts/et-7-et-72-et-902-probe)
-
-## Thermoworks Pro Series
-
-**Highly Recommended**
-
-Thermoworks Pro Series probes for their ChefAlarm system work well, and respond faster than ET-72/73 due to their smaller probe tips. Note these are thermistor-based probes, and not the high-precision Thermoworks thermocouple-based design. These probes are well built with better moisture resistance and larger temperature range too.
-  * Cable length: 47 inches
-  * Maximum working temperature: 644F
-  * Maximum cable temperature: 700F
-
-![](http://i.imgur.com/eMb3xMK.png)
-
-Recommended HeaterMeter resistance: 10k ohm (standard)
-
-  * **Models all available from [Thermoworks](http://www.thermoworks.com/products/alarm/chefalarm.html#ProbeTab)**
-  * TX-1001X-OP [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1100-chefalarm-penetration-probe.html)
-  * TX-1002X-NP Needle Probe (500F max cable temperature) [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1101-mini-needle-probe-for-chefalarm.html)
-  * TX-1003X-AP Air Probe with Grate Clip [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1186-dot-oven-probe-and-clip.html)
-  * TX-1004X-SP Straight Penetration Probe [UK Clone](http://thermometer.co.uk/probes-leads-fittings/1175-penetration-probe-for-dot-or-chefalarm.html)
-  * TX-1005X-12 12 Inch Probe
 
 ## Maverick ET-732
 
@@ -91,8 +93,12 @@ These probes can be used, but they are wired backwards so the PCB mount probe ja
 
 Thermocouples have a higher maximum temperature rating, but their low voltage change per degree requires special amplifier circuitry or special purpose thermocouple-reading chips. HeaterMeter hardware v4.2 and above has optional support for a thermocouple pit probe. Any K-type thermocouple is supported, and the HeaterMeter jack is a standard miniature type connector. Thermocouples with spade connectors can be used by clipping them to fit into the jack, although this isn't the most secure of connections.
 
+* [Thermoworks](http://www.thermoworks.com/Handheld-Probes/Probes/Type-K-Thermocouple/General-Purpose?tw=HEATERMETER) -> Probes -> Type K Thermocouple -> General Purpose (or High Heat)
+  * [Alligator Clip Thermocouple](http://www.thermoworks.com/8468-22?tw=HEATERMETER)
+  * [Washer Thermocouple](http://www.thermoworks.com/PRB-K-440?tw=HEATERMETER) (attach to existing dial thermometer)
+  * [Air Temp with Grate Clip Thermocouple](http://www.thermoworks.com/TW-113-442-GC?tw=HEATERMETER)
+  * [Crocodile Clip Oven Probe](http://www.thermoworks.com/THS-113-041?tw=HEATERMETER) **NOT RECOMMENDED** the exposed tip is too sensitive to passing heated air currents
 * [Auber Instruments](http://www.auberins.com/) -> Temperature Sensors -> Thermocouple Sensors
-* [Thermoworks](http://thermoworks.com/) -> Probes -> Thermocouple 
 * [Amazon](http://www.amazon.com/s/?_encoding=UTF8&camp=1789&creative=390957&field-keywords=k%20thermocouple&linkCode=ur2&rh=i%3Aaps%2Ck%3Ak%20thermocouple&sprefix=k%20therm%2Caps%2C202&tag=httpcapnbrnet-20&url=search-alias%3Daps&linkId=A64FD5UPDR7NLWJ7)
 
 ### Thermocouple Advantages
@@ -107,3 +113,7 @@ Thermocouples have a higher maximum temperature rating, but their low voltage ch
 
 * HeaterMeter hardware is cheaper to implement, no amplifier or special connector required.
 * Can use a food probe as a pit probe if the pit probe becomes damaged.
+
+## Isolated vs Non-Isolated Probes
+
+Most probes, both thermistor and thermocouples, are designed for use with battery powered measurement devices and as such can save money in their construction by not having their wiring *isolated* from their wire sheaths (the metal tubes and stainless wire braid). This can cause problems with HeaterMeter because if the metal braid becomes grounded to Earth, some current will choose to flow through that connection rather than back to the HeaterMeter and throws off the temperature readings in the form of noise. Non-isolated probes can cause wildly inaccurate readings, off by even 50 degrees or more, that change randomly. For this reason probes that are **isolated probes are preferred**, however non-isolated probes can be used if great care is taken to keep them from becoming grounded.
