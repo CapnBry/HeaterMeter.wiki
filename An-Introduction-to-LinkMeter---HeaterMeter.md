@@ -13,18 +13,16 @@ HeaterMeter can also refer to the project as a whole, including all the software
 
 ## Cost
 
-Cost for a pretty standard build with RaspberryPi (LinkMeter), SD card, wifi, power, fan, character LCD, and one probe (although you probably want more than that, one is required for reading Pit temperature). Other addons include thermocouple support (~$15 parts/shipping), RF receiver (~$10-15 PCB/parts/shipping), Servo for damper and damper parts (depends on your design).
+Cost for a pretty standard build with RaspberryPi (LinkMeter), SD card, wifi, power, fan, character LCD, and one probe (although you probably want more than that, one is required for reading Pit temperature). Other addons include thermocouple support ($15 parts/shipping), Servo for damper and damper parts (depends on your design).
 
 |Description|Cost|
 |-----------|----|
-|Mouser Parts|$35+$5 shipping|
-|DigiKey Parts|$19+$5 shipping|
-|HeaterMeter PCB|$15|
-|RaspberryPi|$37|
+|Mouser Parts|$56+$5 shipping|
+|HeaterMeter PCB|$13|
+|RaspberryPi|$12 (Zero W) or $37 (Pi 3)|
 |4GB SD Card|$5|
-|Wifi Adapter|$9|
 |At least one probe|$15|
-|12V Power adapter|$6|
+|12V Power adapter|$11|
 |Ethernet cable|$1|
-|Case|$25+$5 shipping (or 3D print your own)|
-|Total|$182|
+|Case|$20 (or 3D print your own)|
+|Total|$138-163|
