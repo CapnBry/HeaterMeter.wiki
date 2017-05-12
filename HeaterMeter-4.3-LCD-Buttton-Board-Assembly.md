@@ -1,6 +1,6 @@
 ## Hardware Assembly
 
-[Youtube Assembly Video](https://youtu.be/J6wyP6Ai5_E)
+[![Youtube Assembly Video](https://img.youtube.com/vi/J6wyP6Ai5_E/0.jpg)](https://youtu.be/J6wyP6Ai5_E "Youtube Assembly Video")
 
 The HeaterMeter v4.3 LCD Backpack PCB has two sides and components are placed on both. The silkscreen outlines indicate the component footprints where they should placed. As with the base board, the easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces.
 
