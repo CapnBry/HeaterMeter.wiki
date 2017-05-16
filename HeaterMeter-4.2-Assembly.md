@@ -244,6 +244,12 @@ If building for the Raspberry Pi Model A+, the steps at [[Pi APlus Modifications
 
 The composite RCA jack on the RaspberryPi interferes with the HeaterMeter PCB in a way that is most unsatisfactory. It can be removed by desoldering it, but doing so chances damaging the nearby components with the amount of heat required to remove all the RCA jack solder. Simply clip the RCA jack off with wire cutters. It feels wrong to deface a brand new tiny computer like this but FFS, just save yourself the hassle. If you later decide you hate HeaterMeter and would rather have your composite video output (and you can find a display with composite in somehow), [Mouser carries RCA jacks in any color for 80 cents](http://www.mouser.com/ProductDetail/Switchcraft/PJRAN1X1U01X/?qs=%2fha2pyFaduhA2dCbClozE0M8thHp4IZMpitol3BhLqRLppD9blRIxA%3d%3d).
 
+### Optional Components
+
+**Ambient Temperature Thermistor** A thermistor can be attached to one of the probe jacks to allow for ambient temperature measurement when a probe is not inserted into the jack. When looking at the board from the top, solder the thermistor between the far right pin and the close pin of the jack. Remember, the probe coefficients in the configuration need to be set for the proper probe type connected. That is, when you have no probe inserted the configuration should be set for the thermistor coefficients and when a probe is inserted they should be set to match the probe type. This modification can be seen on the Food3 jack here on a v4.0 board.
+
+[![Image](https://lh5.googleusercontent.com/-llmS0PD7dMQ/UEKibZc5uuI/AAAAAAAAAz0/9msqKAfNfYo/s640/IMG_1094.JPG)](https://picasaweb.google.com/lh/photo/zpPmHbWERDCEXAi0YaRwLdMTjNZETYmyPJy0liipFm0?feat=embedwebsite "PHOTO51")
+
 ## Software Installation
 
 Proceed to [[HeaterMeter 4.x Software]]
