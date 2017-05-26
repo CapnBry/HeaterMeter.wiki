@@ -14,6 +14,8 @@ Do this to **all four edges** of the board to prevent any issues down the road. 
 
 ## Hardware Assembly
 
+[![Youtube Assembly Video](https://img.youtube.com/vi/Ze2Ze3S2BW8/0.jpg)](https://youtu.be/Ze2Ze3S2BW8 "Youtube Assembly Video")
+
 The HeaterMeter v4.3 PCB has two sides but components only go on one side. The silkscreen outlines indicate the component footprints where they should placed, which is on the underside of the board (the side opposite the "HeaterMeter v4.3.3" text and boxy robot logo). The easiest way to assemble the board is to start with the flattest components and work your way to the larger pieces.
 
 ![BaseRender](http://heatermeter.com/devel/pcb/hm-4.3/base-bottom.png)
