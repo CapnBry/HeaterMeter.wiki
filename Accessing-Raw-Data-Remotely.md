@@ -165,6 +165,14 @@ Done!
 
 Example cURL requests: `curl --data "sp=250&pn0=Pit&apikey=XXXX" http://heatermeter.local/cgi-bin/luci/lm/set` or `curl --data "sp=250&pn0=Pit" http://heatermeter.local/cgi-bin/luci/lm/set?apikey=XXXX` or for just a single parameter `curl --data "value=250" http://heatermeter.local/cgi-bin/luci/lm/set/sp?apikey=XXXX`
 
+## AVR Firmware Upload
+
+API version 1 (POST) - `/cgi-bin/luci/lm/api/fw`
+
+The AVR firmware can be updated remotely by posting a IHEX formatted file. The file should be included in the POST body with the field name `hexfile` and is required or a 403 error will be returned.
+
+Example cURL request: `curl --form hexfile=@"path/to/local/heatermeter.hex" "http://heatermeter.local/cgi-bin/luci/lm/api/fw?apikey=XXX"
+
 ## Streaming Status
 
 The current status can also be streamed using the HTTP server-sent events protocol from the URI `/luci/lm/stream`. Updates are sent with between 1 and 5 seconds, depending on changes in the data.
@@ -220,11 +228,3 @@ Graph data is in CSV format and is accessible from the URI `/luci/lm/hist`. The 
 1405347300,65,91.587222222222,nan,47.982222222222,84.888888888889,0
 1405347480,65,91.707777777778,nan,48.182222222222,84.751111111111,0
 ~~~
-
-## AVR Firmware Upload
-
-API version 1 (POST) - `/cgi-bin/luci/lm/api/fw`
-
-The AVR firmware can be updated remotely by posting a IHEX formatted file. The file should be included in the POST body with the field name `hexfile` and is required or a 403 error will be returned.
-
-Example cURL request: `curl --form hexfile=@"path/to/local/heatermeter.hex" "http://heatermeter.local/cgi-bin/luci/lm/api/fw?apikey=XXX"
