@@ -6,6 +6,62 @@ This list may not always be fully up to date. The JSON data is pretty self-expla
 
 LinkMeter includes support for autodiscovery of devices via the ZeroConf/mDNS/DNS-SD (Bonjour/Avahi) protocol. The service is advertised as an _http._tcp (Web Site) service with the name `HeaterMeter BBQ Controller on %h` where %h is the hostname. The txt record contains a path key which is the URI of the LinkMeter webpage. All REST API functions are under the URI /cgi-bin/luci/lm/api
 
+A second method of finding devices on the user's network is to query the HeaterMeter Device Registry by GETing the URL `https://heatermeter.com/devices/?fmt=json`. A JSON object will be returned which lists the internal IP addresses for interfaces on the device. This list will only be populated if the request is made from the same public IP address as the device (they are both NATed through the same home router). That is, if the request is made from the cellphone network and the device is on home wifi, the device will not be found. Look through the interface list for an IP address with a non-zero packet count. Multiple devices may be found as illustrated below.
+~~~
+{
+  "ip": "47.198.193.115",
+  "total": {
+    "all": 2006,
+    "week": 244,
+    "month": 628
+  },
+  "devices": [
+    {
+      "device_id": "1952",
+      "model": "BCM2835",
+      "revision": "000e",
+      "serial": "0000000091752c9f",
+      "hostname": "BencHM",
+      "seen": "1498592611",
+      "uptime": "54",
+      "interfaces": [
+        {
+          "name": "eth0",
+          "addr": "192.168.200.1",
+          "packets": "0"
+        },
+        {
+          "name": "wlan0",
+          "addr": "192.168.2.16",
+          "packets": "44"
+        }
+      ]
+    },
+    {
+      "device_id": "1746",
+      "model": "BCM2835",
+      "revision": "0010",
+      "serial": "0000000078c7f575",
+      "hostname": "BencHM",
+      "seen": "1498670612",
+      "uptime": "55",
+      "interfaces": [
+        {
+          "name": "eth0",
+          "addr": "192.168.200.1",
+          "packets": "0"
+        },
+        {
+          "name": "wlan0",
+          "addr": "192.168.2.16",
+          "packets": "59"
+        }
+      ]
+    }
+  ]
+}
+~~~
+
 ## Version
 
 API version 1 (GET) - `/cgi-bin/luci/lm/api/version`
@@ -164,3 +220,11 @@ Graph data is in CSV format and is accessible from the URI `/luci/lm/hist`. The 
 1405347300,65,91.587222222222,nan,47.982222222222,84.888888888889,0
 1405347480,65,91.707777777778,nan,48.182222222222,84.751111111111,0
 ~~~
+
+## AVR Firmware Upload
+
+API version 1 (POST) - `/cgi-bin/luci/lm/api/fw`
+
+The AVR firmware can be updated remotely by posting a IHEX formatted file. The file should be included in the POST body with the field name `hexfile` and is required or a 403 error will be returned.
+
+Example cURL request: `curl --form hexfile=@"path/to/local/heatermeter.hex" "http://heatermeter.local/cgi-bin/luci/lm/api/fw?apikey=XXX"
