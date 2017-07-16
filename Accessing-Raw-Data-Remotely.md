@@ -1,10 +1,10 @@
 This list may not always be fully up to date. The JSON data is pretty self-explanitory so always refer to a live LinkMeter system for the most up-to-date parameter information. This documentation refers to the LinkMeter v14 and above with dedicated REST API, for information about older access methods, refer to [[Accessing Raw Data Remotely (v13 and below)]]
 
-**All read functions** must be called with the GET HTTP method. **All write functions** must be called with the POST HTTP method. Write functions also require a valid API key obtained from the configuration webui page. The key can either be added as part of the request URI with the name apikey (`/cgi-bin/luci/lm/api/set?apikey=XXXX`) or as part of the POST body. POST bodies should use the `application/x-www-form-urlencoded` MIME type.
+**All read functions** must be called with the GET HTTP method. **All write functions** must be called with the POST HTTP method. Write functions also require a valid API key obtained from the configuration webui page. The key can either be added as part of the request URI with the name apikey (`/luci/lm/api/set?apikey=XXXX`) or as part of the POST body. POST bodies should use the `application/x-www-form-urlencoded` MIME type.
 
 ## Discovery
 
-LinkMeter includes support for autodiscovery of devices via the ZeroConf/mDNS/DNS-SD (Bonjour/Avahi) protocol. The service is advertised as an _http._tcp (Web Site) service with the name `HeaterMeter BBQ Controller on %h` where %h is the hostname. The txt record contains a path key which is the URI of the LinkMeter webpage. All REST API functions are under the URI /cgi-bin/luci/lm/api
+LinkMeter includes support for autodiscovery of devices via the ZeroConf/mDNS/DNS-SD (Bonjour/Avahi) protocol. The service is advertised as an _http._tcp (Web Site) service with the name `HeaterMeter BBQ Controller on %h` where %h is the hostname. The txt record contains a path key which is the URI of the LinkMeter webpage. All REST API functions are under the URI /luci/lm/api
 
 A second method of finding devices on the user's network is to query the HeaterMeter Device Registry by GETing the URL `https://heatermeter.com/devices/?fmt=json`. A JSON object will be returned which lists the internal IP addresses for interfaces on the device. This list will only be populated if the request is made from the same public IP address as the device (they are both NATed through the same home router). That is, if the request is made from the cellphone network and the device is on home wifi, the device will not be found. Look through the interface list for an IP address with a non-zero packet count. Multiple devices may be found as illustrated below.
 ~~~
@@ -64,7 +64,7 @@ A second method of finding devices on the user's network is to query the HeaterM
 
 ## Version
 
-API version 1 (GET) - `/cgi-bin/luci/lm/api/version`
+API version 1 (GET) - `/luci/lm/api/version`
 First thing an application wishing to interface with LinkMeter should do is query the version to determine the API version and what functions are available.
 
 ~~~
@@ -87,9 +87,9 @@ The HTTP result codes for this URL are unique in that it is a READ API that can 
 
 ## Current Status
 
-API version 1 (GET) - `/cgi-bin/luci/lm/api/status`
+API version 1 (GET) - `/luci/lm/api/status`
 
-The current status (probe temperatures, etc) in JSON format. Values from inside the current status JSON object can be requested by appending a path to the request URI. Array objects are referenced by their 0-based index. For example, to request the name of probe 0, request `/cgi-bin/luci/lm/api/status/temps/0/n`. If the request is specific enough to result in a single value, the returned MIME type is `text/plain` as the result is no longer a valid JSON object. If a value is not found, null is returned.
+The current status (probe temperatures, etc) in JSON format. Values from inside the current status JSON object can be requested by appending a path to the request URI. Array objects are referenced by their 0-based index. For example, to request the name of probe 0, request `/luci/lm/api/status/temps/0/n`. If the request is specific enough to result in a single value, the returned MIME type is `text/plain` as the result is no longer a valid JSON object. If a value is not found, null is returned.
 
 ~~~
 {
@@ -130,9 +130,9 @@ The current status (probe temperatures, etc) in JSON format. Values from inside 
 
 ## HeaterMeter Configuration
 
-API version 1 (GET/POST) - `/cgi-bin/luci/lm/api/config`
+API version 1 (GET/POST) - `/luci/lm/api/config`
 
-Perform a GET request to return the current HeaterMeter configuration JSON object. Like the status request, specific individual parameters can be returned by adding a path to the URI (e.g. `/cgi-bin/luci/lm/api/config/sp`). Perform a POST request to the base URI to set one or more parameters by name in the POST body, which will return a `text/plain` result. For a list of settable parameters see, [[URLs and Commands]]
+Perform a GET request to return the current HeaterMeter configuration JSON object. Like the status request, specific individual parameters can be returned by adding a path to the URI (e.g. `/luci/lm/api/config/sp`). Perform a POST request to the base URI to set one or more parameters by name in the POST body, which will return a `text/plain` result. For a list of settable parameters see, [[URLs and Commands]]
 
 ~~~
 GET: application/json
@@ -163,15 +163,15 @@ pn0 to Pit = OK
 Done!
 ~~~
 
-Example cURL requests: `curl --data "sp=250&pn0=Pit&apikey=XXXX" http://heatermeter.local/cgi-bin/luci/lm/set` or `curl --data "sp=250&pn0=Pit" http://heatermeter.local/cgi-bin/luci/lm/set?apikey=XXXX` or for just a single parameter `curl --data "value=250" http://heatermeter.local/cgi-bin/luci/lm/set/sp?apikey=XXXX`
+Example cURL requests: `curl --data "sp=250&pn0=Pit&apikey=XXXX" http://heatermeter.local/luci/lm/set` or `curl --data "sp=250&pn0=Pit" http://heatermeter.local/luci/lm/set?apikey=XXXX` or for just a single parameter `curl --data "value=250" http://heatermeter.local/luci/lm/set/sp?apikey=XXXX`
 
 ## AVR Firmware Upload
 
-API version 1 (POST) - `/cgi-bin/luci/lm/api/fw`
+API version 1 (POST) - `/luci/lm/api/fw`
 
 The AVR firmware can be updated remotely by posting a IHEX formatted file. The file should be included in the POST body with the field name `hexfile` and is required or a 403 error will be returned.
 
-Example cURL request: `curl --form hexfile=@"path/to/local/heatermeter.hex" "http://heatermeter.local/cgi-bin/luci/lm/api/fw?apikey=XXX"
+Example cURL request: `curl --form hexfile=@"path/to/local/heatermeter.hex" "http://heatermeter.local/luci/lm/api/fw?apikey=XXX"
 
 ## Streaming Status
 
