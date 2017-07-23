@@ -17,7 +17,7 @@
 * Support more precise SRTP ("Long PID") where the output controller operates independently of the the measuring loop. Make the fan run at "MIN SPEED" for percent * 100 ms * MINSPEED/100
     * Support on-the-fly PID period
 * Archive library.  Text file associated with each item
-    * Save probe names!
+    * Snapshot HeaterMeter JSON config when archiving, for probe names and ability to reuse HM config
     * Date / Time, duration
     * Title 
     * Short description
@@ -33,8 +33,7 @@
     * Copy entire heatermeter config snapshot when stashing
 * Graph
     * Ability to toggle between absolute time and relative time from start
-    * Ability to save PNG from home screen
-      * Auto upload png to imgur / facebook / twitter / Google+
+    * Ability to save auto upload home grpah png to imgur / facebook / twitter / Google+
     * Add annotations
     * Ability to trim the database
       * Can maybe do rrdtool dump | `awk '/<row>/{if ($6 > 1406726460) print; next}{print}'` | rrdtool restore
@@ -52,7 +51,6 @@
     * Low fuel alarm - if not in startup mode and average output is greater than or equal to x% for y sec sound alarm.
 * Unknown probe Steinhart webui
 * Easier initial setup
-    * Set initial wifi to AP mode. dnsmasq needs to run when in this configuration but not once in client mode. Can it switch automatically?
     * Captive portal if in AP mode.
     * eth0/wlan bridging. Needs 4addr support at the AP.
 * HeaterMeter configuration profiles. Defaults, A, B. Selectable from "Reset Config?" on HeaterMeter. A and B could be names?
@@ -71,11 +69,11 @@
     * upnp firewall?
 * User CSS gallery
 * Store graph images? Photos?
+* Cloud streaming version without direct access to device (ZeroMQ or mqtt?)
 
 ### HeaterMeter PCB
 
 * Allow use of one of the ADC pins to connect to a potentiometer to allow direct manual mode control based on pot position.
-* Solder pads for the unused output pins.
 * Cuttable trace for LCD backlight in addition to 0 ohm resistor.
 * Add "AUX" port. An output that runs through a mosfet that can either supply 3.3V, 5V or 12V as one of the configurable LEDs
 * Integrate switching power supply into PCB?
