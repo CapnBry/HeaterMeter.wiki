@@ -156,14 +156,15 @@ ucid |  HeaterMeter version
 The mail transfer agent "msmtp" must be configured before any of the sendmail (email/SMS) commands will work. The web interface for this is under Services -> SMTP. If you prefer editing files, edit `/etc/msmtprc` with the information appropriate for your mail server
 
 ### SMTP over SSL / Gmail
+You will need to turn on [Access for less secure apps](https://support.google.com/accounts/answer/6010255) for your gmail account
 ~~~
 account default
 host smtp.gmail.com
-port 465
+port 587
 auth on
 tls on
 tls_certcheck off
-tls_starttls off
+tls_starttls on
 from yourname@gmail.com
 user yourname@gmail.com
 password password
