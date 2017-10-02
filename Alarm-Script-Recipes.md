@@ -155,6 +155,39 @@ ucid |  HeaterMeter version
 ## MSMTP Configuration
 The mail transfer agent "msmtp" must be configured before any of the sendmail (email/SMS) commands will work. The web interface for this is under Services -> SMTP. If you prefer editing files, edit `/etc/msmtprc` with the information appropriate for your mail server
 
+### Using the HeaterMeter mail relay
+
+HeaterMeter provides a mail gateway for use sending your device to any email server, without degrading your account security in any way. To configure this, use the following settings. All fields listed below are **required** do not make any changes.
+
+  * Server host name or IP: heatermeter.com
+  * Server port number: 587
+  * Email 'from' address: notify@heatermeter.com
+  * Requires authentication: checked
+  * Account user name: heatermeter
+  * Account password: Your Raspberry Pi serial number -see below-
+  * Enable TLS/SSL encryption: checked
+  * Use STARTTLS: checked
+  * Verify server certificate: **not** checked
+
+The account password needs to match your Raspberry Pi's serial number. This can be found under System -> Raspberry Pi -> cpu_serial. The serial/password much include all numbers/letter, do not omit the leading zeros and be sure there is no whitespace in the password.
+
+Account validation occurs by checking your your serial number against the IP address in the [HeaterMeter Device Registration database](http://heatermeter.com/devices/) so be sure your HeaterMeter is listed there or the authentication will fail. You may only send messages smaller than 1KB (1024 bytes) and email volume is rate limited to prevent abuse. You may also need to add notify@heatermeter.com to your email address book to prevent SPAM flagging.
+
+Sending messages to gmail and hotmail accounts have been tested working.
+
+~~~
+account default
+host heatermeter.com
+port 587
+auth on
+tls on
+tls_certcheck off
+tls_starttls on
+from notify@heatermeter.com
+user heatermeter
+password (your Pi serial number)
+~~~
+
 ### SMTP over SSL / Gmail
 You will need to turn on [Access for less secure apps](https://support.google.com/accounts/answer/6010255) for your gmail account
 ~~~
