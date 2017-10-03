@@ -161,7 +161,7 @@ HeaterMeter provides a mail gateway for use sending your device to any email ser
 
   * Server host name or IP: heatermeter.com
   * Server port number: 587
-  * Email 'from' address: notify@heatermeter.com
+  * Email 'from' address: alert@heatermeter.com
   * Requires authentication: checked
   * Account user name: heatermeter
   * Account password: Your Raspberry Pi serial number -see below-
