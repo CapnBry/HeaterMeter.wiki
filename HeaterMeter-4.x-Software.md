@@ -1,14 +1,13 @@
 ## Software Installation
 
+Download the firmware image from [HeaterMeter Downloads](https://heatermeter.com/dl/). Be sure to download the firmware appropriate for the Raspberry Pi model you are using. Images are not compatible between device models, but the configuration is. Wifi client credentials can also be automatically configured using this facility, preventing any need for editing the configuration files to get the HeaterMeter on your network.
 
-**Raspberry Pi 2 and 3 Users:** Download the the ZIP file found in the [snapshots](http://heatermeter.com/devel/snapshots/bcm2708/) folder
-
-**All other Raspberry Pi Models:** Download the [the OpenWrt firmware image (ZIP file)](http://heatermeter.com/devel/release/bcm2708/13/) (v13)
+Unconfigured raw images (with a heatermeter AP mode enabled) can also be downloaded from (the releases directory)[https://heatermeter.com/devel/release/bcm2708/].
 
 * **Instructions for Windows**:  
  Download and unzip [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download?source=files) (binary)
 
- Insert your SD card into your computer, launch Win32 Disk Imager, select the SD card drive, browse for the openwrt IMG file (not the ZIP!), and hit the "Write" button. Writing to the SD card should take only a few seconds. 
+ Insert your SD card into your computer, launch Win32 Disk Imager, select the SD card drive, browse for the HeaterMeter IMG file (not the ZIP if you downloaded that!), and hit the "Write" button. Writing to the SD card should take only a few seconds. 
 
 * **Instructions for Apple OSX**:  
  Download and install [ApplePi-Baker](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/)
@@ -22,9 +21,9 @@
 
   Replace /dev/sdX with the real path to your SD card.
 
-If you already have a [supported](https://github.com/CapnBry/HeaterMeter/wiki/Wireless-Adapters) USB wifi adapter, you can pre-configure your wifi settings by following the instructions [below](https://github.com/CapnBry/HeaterMeter/wiki/HeaterMeter-4.x-Software#wireless-client-setup-via-config-file-step-by-step-easiest-method), otherwise go ahead and insert the SD card into the Raspberry Pi and power it up using either the 12V barrel jack on the HeaterMeter board or the rPi micro USB power input. :warning:**Do not hook up both at the same time!** For the first boot, using the rPi micro USB power input is preferred to verify the operation of your assembled HeaterMeter board without the chance of subjecting the rPi to 12V which will definitely fry components on it. I know from experience.
+If you already have a [supported](https://github.com/CapnBry/HeaterMeter/wiki/Wireless-Adapters) USB wifi adapter, you can pre-configure your wifi settings by following the instructions [below](https://github.com/CapnBry/HeaterMeter/wiki/HeaterMeter-4.x-Software#wireless-client-setup-via-config-file-step-by-step-easiest-method), otherwise go ahead and insert the SD card into the Raspberry Pi and power it up using either the 12V barrel jack on the HeaterMeter board or the rPi micro USB power input. :warning:**Do not hook up both at the same time!** For the first boot, using the rPi micro USB power input is preferred to verify the operation of your assembled HeaterMeter board without the chance of subjecting the rPi to 12V which will definitely fry components on it.
 
-If this is the first time you've booted the rPi using the prepared SD card, the HeaterMeter firmware will be installed automatically onto the ATmega238P.  Within 30 seconds of booting, the LCD should light up and display **-No Pit Probe-**.  If you've built the thermocouple version, you will see a reported temp of around 19F instead of "-No Pit Probe-".  You will need to change the **Probe 0** type to **Thermocouple** in the web config.  If you don't see anything on the LCD, but it lights up, try adjusting the contrast potentiometer with a small screwdriver.
+If this is the first time you've booted the rPi using the prepared SD card, the HeaterMeter firmware will be installed automatically onto the ATmega328.  Within 30 seconds of booting, the LCD should light up and display **-No Pit Probe-**.  If you've built the thermocouple version, you will see a reported temp of around 4F-19F instead of "-No Pit Probe-".  You will need to change the **Probe 0** type to **Thermocouple** in the web config.  If you don't see anything on the LCD, but it lights up, try adjusting the contrast potentiometer with a small screwdriver.
 
 ## Configuration
 
@@ -34,7 +33,7 @@ By default the rPi's ethernet is set to both the IP address 192.168.200.1 and DH
 
 ## Wireless (WiFi)
 
-The stock image includes drivers for any rtl8192cu-based or RT5370 USB wifi adapters. See [[Wireless Adapters]] for a more complete listing. The adapter should be recognized if inserted before booting and be shown in the System -> Network -> Wifi web configuration pages. Both AP and client mode are supported, and starting with LinkMeter v12 the device will be configured as an open Access Point with the name (SSID) "heatermeter", on IP address http://192.168.201.1/ or http://OpenWrt.local/ (only if connecting through the wifi!)
+The stock image includes drivers for any rtl8192cu-based and RT5370 USB wifi adapters, and the wifi device integrated on Raspberry Pi 3 and Zero W. See [[Wireless Adapters]] for a more complete listing. The adapter should be recognized if inserted before booting and be shown in the System -> Network -> Wifi web configuration pages. Both AP and client mode are supported, and starting with LinkMeter v12 the device will be configured as an open Access Point with the name (SSID) "heatermeter", on IP address http://192.168.201.1/ or http://OpenWrt.local/ (only if connecting through the wifi!)
 
 ### Wireless Client Setup via config file step-by-step (easiest method)
 
@@ -75,38 +74,6 @@ The configuration takes place at the end of boot, after the network has already 
 
 **Note**: If your wifi SSID or password contains quotes (single ' or double ") then you're going to experience a nightmare trying to get this to work. E.g. your SSID is `"Bryan's Wifi"` = mal tiempo.
 
-### Wireless Client Setup via Web Config step-by-step 
+### USB Mass Storage wifi configuration
 
-**Note**: This is not required if you followed the above process and your wireless is working fine.
-
-**Step 1**: Use a web browser to go to http://ip-address-shown-on-heatermeter/ which should land you on the HeaterMeter home page. It's blue. It has flaaaaames. It's pretty American. (No photo, you'll know it when you see it)
-
-**Step 2**: Click the configuration link on the bottom of the page then navigate to Network -> WiFi and click Scan. If there is no WiFi listed, either your WiFi adapter is not supported or you don't have a power supply capable of providing enough power to the wireless adapter.
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-1.png)
-
-**Step 3**: Find your wireless network and click Join. My name is lame. Yours I'm sure is hilarious and expresses your individuality.
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-2.png)
-
-**Step 4**: Enter your wireless password. I'm guessing it is "12345"!
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-3.png)
-
-**Step 5**: Don't touch a cotton pickin' thing on the page that comes up. You're not smarter than the defaults or else you wouldn't need this guide. Just press "Save and Apply"
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-4.png)
-
-**Step 6**: This is where you think things have gone wrong because the "Waiting for changes to be applied..." never goes away. I don't know what it is waiting for, perhaps a new pope to be elected. I've never waited that long. Just wait 15 seconds and move on.
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-5.png)
-
-**Step 7**: Navigate to Network -> Interfaces. You should see you're on your wifi network now and you can see the IP address on your home network you can use to see the LinkMeter site. *If your wifi never gets an IP address it's likely because you can't have both wired and wireless adapters on the same subnet. See [[Basic Troubleshooting]] for more.* I'm not good with numbers so I like to use a name. To use a name, click "Edit" on the wireless network
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-6.png)
-
-**Step 8**: Enter a name. I like short names "hm", "hmpi", or "bob". "Save and Apply" to commit the change. You'll get our old friend the "Waiting for changes..." pope-watcher but rest assured next time this puppy boots it will register on your home network with that name. Not all routers support named DHCP registration so if it doesn't work, use the IP address from the previous step 7.
-
-![Image](http://capnbry.net/~bmayland/fi/bbq/hm-wifi-7.png)
-
-**IMPORTANT** Once you configure your wifi to be a client on your network, you must reboot to switch from wired to wireless connectivity. That is, you can not boot with ethernet plugged in then configure the wifi and just unplug the ethernet cable. You must reboot after unplugging the ethernet cable for the wifi to be accessible.
+A USB mass storage device (USB stick) can also be used to configure the wifi on bootup. The boot process looks for a config.txt file on the USB stick with the same format as above. Copy / paste the example above, edit it to match your network settings, and save it to your USB stick as config.txt. Insert the USB stick into the Pi and boot. Compared to the normal config.txt processing, the configuration here is not disabled after use so the same USB stick can be used over and over. This is also an easy way to switch between AP mode and client mode without needing to access the microsd card.
