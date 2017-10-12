@@ -22,7 +22,6 @@
     * [[LCD Color Gallery]]
 * Installation
     * [[HeaterMeter 4.x Software]]
-    * [[OpenWrt Packages]]
     * [[Building OpenWrt from Source]] (not necessary if using pre-built image)
 * User Guide
     * [[Heatermeter Operation]]
@@ -32,15 +31,13 @@
     * [[Alarm Script Recipes]] Some example scripts for alarm recipes
     * [[URLs and Commands]] List of all supported commands
       * [[Accessing Raw Data Remotely]]
-    * [[Configuration Autobackup]] Description of how the autobackup works
 * FAQ
     * [[Donations]] Can I send you a few wingwangs for your hard work?
-    * [[Basic Auth]] How do I enable HTTP basic authentication instead of using the login page?
     * [[Network Ports]] What ports do I need to forward to access the web site from outside my network?
     * [[Console Hang]] The console on my RaspberryPi hangs after booting.
     * [[Thermistor]] The 'Ambient' temperature sensor is way off.
     * [[Serial checksum errors]] How many serial errors is too many errors?
-    * [[HeaterMeter Device Registration]] How to find HeaterMeter on your network (v12)
+    * [[HeaterMeter Device Registration]] How to find HeaterMeter on your network (v12+)
 * [[Basic Troubleshooting]]
 
 ### Forums
