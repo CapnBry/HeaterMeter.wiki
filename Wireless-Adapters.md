@@ -34,7 +34,7 @@
 
 ### Broadcom (brcmfmac) Tested
 
-* Raspberry Pi 3 integrated wifi module (bcm4334)
+* Raspberry Pi 3 / Zero W integrated wifi module (bcm4334)
 
 ## Do not work
 * TP-LINK TL-WN725N Wireless N Nano USB Adapter (8188eu does not support cfg80211)
