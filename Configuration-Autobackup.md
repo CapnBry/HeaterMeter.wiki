@@ -1,4 +1,8 @@
-As of LinkMeter v7, your OpenWrt configuration is automatically backed up on every successful boot. When a fresh default image is flashed to the SD card, using Win32DiskImager or dd, configuration is restored from this area to return your configuration.
+**This information is obsoleted** by Release v14, which no longer does the configuration autobackup. The only way to retain your configuration between firmware updates is to use the System -> Backup / Flash Firmware webui and leave the "Keep settings" box checked.
+
+***
+
+From LinkMeter v7 to v13, your OpenWrt configuration is automatically backed up on every successful boot. When a fresh default image is flashed to the SD card, using Win32DiskImager or dd, configuration is restored from this area to return your configuration.
 
 ### Where is it stored?
 The `/etc/init.d/config_restore` script creates a new 64MB partition (partition 4) at the end of your SD card. This partition is mounted and the system is backed up to `/mnt/mmcblk0p4/backup.tar.gz`.
