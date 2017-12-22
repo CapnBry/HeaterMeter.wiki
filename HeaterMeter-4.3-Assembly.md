@@ -36,9 +36,9 @@ There are two circuit boards (PCBs) needed to assemble the full HeaterMeter whic
 * OSH Park [LCD/Button](https://www.oshpark.com/shared_projects/c29pZaTC)
 
 ![LCD Render](http://heatermeter.com/devel/pcb/hm-4.3/render-lcd.jpg)
-* Schematic Image [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterPi.png) and [Button/LCD](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD.png)
+* Schematic Image [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434.png) and [Button/LCD](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD.png)
 * EAGLE 6 [schematics and boards](http://heatermeter.com/devel/pcb/hm-4.3/)
-* DorkBot/OSH Park [cam job](http://heatermeter.com/devel/pcb/hm-4.3/DorkbotBry.cam) or cam output [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterPi-433-dorkbot.zip) and [LCD/Button](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD-433-dorkbot.zip). Use cam output if you just want a board made with no modifications.
+* DorkBot/OSH Park [cam job](http://heatermeter.com/devel/pcb/hm-4.3/DorkbotBry.cam) or cam output [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434-dorkbot.zip) and [LCD/Button](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD434-dorkbot.zip). Use cam output if you just want a board made with no modifications.
 * Individual PCBs can be ordered from the Official HeaterMeter Store for both [Thermocouple/Thermistor](https://store.heatermeter.com/products/heatermeter-v4-3-thermocouple-pcb-set) or [Four Thermistor](https://store.heatermeter.com/products/heatermeter-v4-3-circuit-board-set-only)
 
 ## Assembly
