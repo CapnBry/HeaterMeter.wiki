@@ -8,12 +8,12 @@ I needed to do some other testing so I thought it would be fun to illustrate how
 
  * Center - A probe located centrally over the big green egg ceramic disk (or is it a disc?). This probably would be the A#1 duke of positions to place your control thermometer it weren't taken up by all the inconsiderate meat we're trying to cook. We'll use this probe as our reference we're trying to track.
  * Far - This probe is located off to the side, but with the last 3" of probe shielded by the ceramic. This is a typical location a probe would be placed if the grill had food on it.
- * Close - This probe is also off to the side but you dumbass, the tip is in the draft of the fire. This probe experiences most of the unshielded heat of the fire and is where the "Far" probe might end up if things get knocked around
+ * Near - This probe is also off to the side but you dumbass, the tip is in the draft of the fire. This probe experiences most of the unshielded heat of the fire and is where the "Far" probe might end up if things get knocked around
  * Dome - The orange line is a bare thermocouple in the dome, which I am claiming to be "just as good as at grill level".
 
 [![Graph](http://i.imgur.com/5dm4YJ4.png)](http://imgur.com/5dm4YJ4)
 
-There's a lot of churn here over 6 hours. Clearly the gray probe ("Close") is never in a good position to asses the temperature compared to the light green ("Center" ) probe. The dark green ("Far") probe is closer, sometimes following the Center probe, but sometimes moving in the opposite direction with temperature differences exceeding to 20F. The big dip down in the middle is where I opened the lid to take a picture of the probes.
+There's a lot of churn here over 6 hours. Clearly the gray probe ("Near") is never in a good position to asses the temperature compared to the light green ("Center" ) probe. The dark green ("Far") probe is closer, sometimes following the Center probe, but sometimes moving in the opposite direction with temperature differences exceeding to 20F. The big dip down in the middle is where I opened the lid to take a picture of the probes.
 
 Let's compare average temperatures starting at the first time the orange probe passes the red setpoint line.
 
@@ -22,7 +22,7 @@ Let's compare average temperatures starting at the first time the orange probe p
 Dome -   249.2    -7
 Center - 256.2    0
 Far -    262.0    5.8
-Close -  280.4    24.2
+Near -  280.4    24.2
 ```
 
 Given that we can't place our thermometer right in the middle of the grill, the dome temperature is 1.2F difference from being at grill level. 1.2F over 6 hours is virtually the same, especially considering the probes are only calibrated within 1F of each other. The dome temperature has less maximum deviation from the center location too. As a caveat, "Dome" **is not the dome thermometer**. That thing is a piece of shit and read anywhere from 240F to 290F through the course of testing despite being literally attached to the thermocouple.
