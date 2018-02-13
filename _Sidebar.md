@@ -1,6 +1,6 @@
 # Intro to HeaterMeter 
 * [Home][home]
-* [Intro to HeaterMeter][An-Introduction-to-LinkMeter---HeaterMeter]
+* [An-Introduction-to-LinkMeter---HeaterMeter][Intro to HeaterMeter]
 * [User manual][usermanual]
 
 # Hardware
