@@ -1,5 +1,5 @@
 # Intro to HeaterMeter 
-* [Home][home]
+* [Home]]
 * [[An-Introduction-to-LinkMeter---HeaterMeter]]
 * [User manual][usermanual]
 
