@@ -4,8 +4,8 @@
 
 # Hardware
 * [Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
- * [v4.2 Hardware](HeaterMeter-4.2-Hardware)
- * [v4.3 Assembly](HeaterMeter-4.2-Assembly)
+  * [v4.2 Hardware](HeaterMeter-4.2-Hardware)
+  * [v4.3 Assembly](HeaterMeter-4.2-Assembly)
 
 # Software
 * [[HeaterMeter Probes]]
