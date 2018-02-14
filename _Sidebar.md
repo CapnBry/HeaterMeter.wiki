@@ -1,4 +1,4 @@
-* [[Home]]
+* [Home]: https://github.com/CapnBry/HeaterMeter/wiki
 * [[An-Introduction-to-LinkMeter---HeaterMeter]]
 * [User manual][usermanual]
 
