@@ -20,6 +20,15 @@
 * [[HeaterMeter 4.x Software]]
 * [[HeaterMeter Probes]]
 
+## User Guide
+* [[HeaterMeter Operation | Heatermeter Operation]]
+* [[LinkMeter Home]]
+* [[Web UI Configuration | Configuration WebUI Documentation]]
+* [[Pit Probe Placement]]
+* [[Alarm Script Recipes]]
+* [[URLs and Commands]]
+* [[Accessing Raw Data Remotely]]
+
 ## WiFi
 * [[Wireless Adapters]]
 * [[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup-via-config-file-step-by-step-easiest-method]]
