@@ -2,6 +2,7 @@
 * [[Home|Home]]
 * [Intro to HeaterMeter](An-Introduction-to-LinkMeter---HeaterMeter)
 ## Hardware
+[[Choosing between v4.2 & v4.3 | HeaterMeter v4.2 or v4.3]]
 ### HeaterMeter 4.2 
 * [[v4.2 Hardware | HeaterMeter 4.2 Hardware]]
 * [[v4.2 Assembly | HeaterMeter 4.2 Assembly]]
