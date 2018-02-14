@@ -10,6 +10,7 @@
   #### HeaterMeter 4.3 
   * [[v4.3 Hardware | HeaterMeter 4.3 Hardware]]
   * [[v4.3 Assembly | HeaterMeter 4.3 Assembly]]
+  * [v4.3 Case](https://www.thingiverse.com/thing:1700586)
 ## Installation
 * [[HeaterMeter 4.x Software]]
 
