@@ -1,5 +1,5 @@
 ## Home
-* [Home](Home)
+* [[Home]]
 * [Intro to HeaterMeter](An-Introduction-to-LinkMeter---HeaterMeter)
 
 ## Hardware
