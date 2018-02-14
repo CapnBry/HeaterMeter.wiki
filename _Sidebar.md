@@ -2,7 +2,7 @@
 * [[Home|Home]]
 * [Intro to HeaterMeter](An-Introduction-to-LinkMeter---HeaterMeter)
 ## Hardware
-* [Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
+[Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
   #### HeaterMeter 4.2 
   * [[v4.2 Hardware | HeaterMeter 4.2 Hardware]]
   * [[v4.2 Assembly | HeaterMeter 4.2 Assembly]]
@@ -11,14 +11,22 @@
   * [[v4.3 Hardware | HeaterMeter 4.3 Hardware]]
   * [[v4.3 Assembly | HeaterMeter 4.3 Assembly]]
   * [v4.3 Case](https://www.thingiverse.com/thing:1700586)
+* [[HeaterMeter Probes]]
+* [[Blower and Servo Wiring]]
+* [[Wireless Adapters]]
+
 ## Installation
 * [[HeaterMeter 4.x Software]]
+* [[HeaterMeter Probes]]
 
 ## WiFi
-[[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup-via-config-file-step-by-step-easiest-method]]
+* [[Wireless Adapters]]
+* [[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup-via-config-file-step-by-step-easiest-method]]
 
-## Build or buy?
+## Where to buy kits?
+[HeaterMeter Store](https://store.heatermeter.com/)
+[Pre-Assembled HeaterMeters](https://tvwbb.com/showthread.php?59833-Community-3D-Printer-Assembly-Trading-Resources)
 
 ## Troubleshooting
-
+[Online Forum](https://tvwbb.com/forumdisplay.php?85-LinkMeter-v2-Homebrew-BBQ-Controller)
 [[ FAQ | Home#FAQ ]]
