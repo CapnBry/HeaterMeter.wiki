@@ -29,4 +29,5 @@
 * [Pre-Assembled HeaterMeters](https://tvwbb.com/showthread.php?59833-Community-3D-Printer-Assembly-Trading-Resources)
 
 ## Troubleshooting
+* [[Basic Troubleshooting]]
 * [Online Community](https://tvwbb.com/forumdisplay.php?85-LinkMeter-v2-Homebrew-BBQ-Controller)
