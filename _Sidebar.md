@@ -1,4 +1,4 @@
-* [Home]
+* [[Home]]
 * [[An-Introduction-to-LinkMeter---HeaterMeter]]
 * [User manual][usermanual]
 
