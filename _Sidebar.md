@@ -1,7 +1,7 @@
 ## Home
 * [[Home|Home]]
 * [Intro to HeaterMeter](An-Introduction-to-LinkMeter---HeaterMeter)
-# [Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
+## Hardware
 ### HeaterMeter 4.2 
 * [[v4.2 Hardware | HeaterMeter 4.2 Hardware]]
 * [[v4.2 Assembly | HeaterMeter 4.2 Assembly]]
@@ -12,8 +12,8 @@
 * [v4.3 Case](https://www.thingiverse.com/thing:1700586)
 ---
 * [[HeaterMeter Probes]]
-* [[Blower and Servo Wiring]]
 * [[Wireless Adapters]]
+* [[Blower and Servo Wiring]]
 
 ## Installation
 * [[HeaterMeter 4.x Software]]
