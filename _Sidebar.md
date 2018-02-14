@@ -4,7 +4,8 @@
 
 # Hardware
 * [Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
-
+* [HeaterMeter v4.2](foo)
+** [HeaterMeter v4.3](foo) 
 # WiFi
 
 # Troubleshooting
