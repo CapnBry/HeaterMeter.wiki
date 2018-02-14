@@ -9,7 +9,7 @@
 
 ## Software
 * [Probes][HeaterMeter Probes]
-* [[LinkMeter Hardware]]
+* [[Foo|LinkMeter Hardware]]
 
 # WiFi
 
