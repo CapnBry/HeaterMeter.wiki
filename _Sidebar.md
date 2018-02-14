@@ -14,8 +14,11 @@
 ## Installation
 * [[HeaterMeter 4.x Software]]
 
-# WiFi
+## WiFi
+[[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup-via-config-file-step-by-step-easiest-method]]
 
-# Troubleshooting
+## Build or buy?
+
+## Troubleshooting
 
 [[ FAQ | Home#FAQ ]]
