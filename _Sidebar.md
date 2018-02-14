@@ -8,8 +8,8 @@
   * [[v4.2 Assembly | HeaterMeter 4.2 Assembly]]
   * [[v4.2 Case | HeaterMeter 4.2 Case]]
   #### HeaterMeter 4.3 
-  * [[HeaterMeter 4.3 Hardware]]
-  * [[HeaterMeter 4.3 Assembly]]
+  * [[v4.3 Hardware | HeaterMeter 4.3 Hardware]]
+  * [[v4.3 Assembly | HeaterMeter 4.3 Assembly]]
 ## Installation
 * [[HeaterMeter 4.x Software]]
 
