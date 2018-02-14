@@ -1,7 +1,6 @@
 ## Home
 * [[Home|Home]]
 * [Intro to HeaterMeter](An-Introduction-to-LinkMeter---HeaterMeter)
-
 ## Hardware
 * [Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
   #### HeaterMeter 4.2 
@@ -11,10 +10,8 @@
   #### HeaterMeter 4.3 
   * [[HeaterMeter 4.3 Hardware]]
   * [[HeaterMeter 4.3 Assembly]]
-
-## Software
-* [Probes][HeaterMeter Probes]
-* [[Foo|LinkMeter Hardware]]
+## Installation
+* [[HeaterMeter 4.x Software]]
 
 # WiFi
 
