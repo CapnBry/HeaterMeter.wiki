@@ -4,9 +4,9 @@
 ## Hardware
 * [Choosing v4.2 or v4.3](HeaterMeter-v4.2-or-v4.3)
   #### HeaterMeter 4.2 
-  * [[HeaterMeter 4.2 Hardware]]
-  * [[HeaterMeter 4.2 Assembly]]
-  * [[HeaterMeter 4.2 Case]]
+  * [[v4.2 Hardware | HeaterMeter 4.2 Hardware]]
+  * [[v4.2 Assembly | HeaterMeter 4.2 Assembly]]
+  * [[v4.2 Case | HeaterMeter 4.2 Case]]
   #### HeaterMeter 4.3 
   * [[HeaterMeter 4.3 Hardware]]
   * [[HeaterMeter 4.3 Assembly]]
