@@ -23,9 +23,9 @@
 * [[Wireless Adapters]]
 * [[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup-via-config-file-step-by-step-easiest-method]]
 
-## Where to buy kits?
-[HeaterMeter Store](https://store.heatermeter.com/)
-[Pre-Assembled HeaterMeters](https://tvwbb.com/showthread.php?59833-Community-3D-Printer-Assembly-Trading-Resources)
+## Where to purchase?
+* [HeaterMeter Store](https://store.heatermeter.com/)
+* [Pre-Assembled HeaterMeters](https://tvwbb.com/showthread.php?59833-Community-3D-Printer-Assembly-Trading-Resources)
 
 ## Troubleshooting
 [Online Forum](https://tvwbb.com/forumdisplay.php?85-LinkMeter-v2-Homebrew-BBQ-Controller)
