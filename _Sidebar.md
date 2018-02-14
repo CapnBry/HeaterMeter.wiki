@@ -1,11 +1,9 @@
 # Home
 * [Home](Home)
-* [Home]: https://github.com/CapnBry/HeaterMeter/wiki
-* [[An-Introduction-to-LinkMeter---HeaterMeter]]
-* [User manual][usermanual]
+* [Intro to HeaterMeter](An-Introduction-to-LinkMeter---HeaterMeter)
 
 # Hardware
-* [Choosing v4.2 or v4.3][HeaterMeter-v4.2-or-v4.3]
+* [Choosing v4.2 or v4.3([HeaterMeter-v4.2-or-v4.3)
 
 # WiFi
 
