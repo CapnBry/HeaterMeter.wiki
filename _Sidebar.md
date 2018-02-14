@@ -8,8 +8,8 @@
 * [v4.3 Assembly](HeaterMeter-4.2-Assembly)
 
 # Software
-    * [[HeaterMeter Probes]]
-    * [[LinkMeter Hardware]]
+* [[HeaterMeter Probes]]
+* [[LinkMeter Hardware]]
 
 # WiFi
 
