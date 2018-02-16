@@ -1,6 +1,6 @@
 ## Software Installation
 
-Download the firmware image from [HeaterMeter Downloads](https://heatermeter.com/dl/). Be sure to download the firmware appropriate for the Raspberry Pi model you are using. Images are not compatible between device models, but the configuration is. Wifi client credentials can also be automatically configured using this facility, preventing any need for editing the configuration files to get the HeaterMeter on your network.
+Download the firmware image from the official [HeaterMeter Downloads](https://heatermeter.com/dl/) site. Be sure to download the firmware appropriate for the Raspberry Pi model you are using. Images are not compatible between device models, but the configuration is. Wifi client credentials can also be automatically configured using this facility, preventing any need for editing the configuration files to get the HeaterMeter on your network.
 
 Unconfigured raw images (with a heatermeter AP mode enabled) can also be downloaded from [the releases directory](https://heatermeter.com/devel/release/bcm2708/).
 
