@@ -35,11 +35,11 @@ By default the rPi's ethernet is set to both the IP address 192.168.200.1 and DH
 
 The stock image includes drivers for any rtl8192cu-based and RT5370 USB wifi adapters, and the wifi device integrated on Raspberry Pi 3 and Zero W. See [[Wireless Adapters]] for a more complete listing. The adapter should be recognized if inserted before booting and be shown in the System -> Network -> Wifi web configuration pages. Both AP and client mode are supported, and starting with LinkMeter v12 the device will be configured as an open Access Point with the name (SSID) "heatermeter", on IP address http://192.168.201.1/ or http://OpenWrt.local/ (only if connecting through the wifi!)
 
-### Wireless Client Setup via config file step-by-step (easiest method)
+### Wireless Client Setup
 
 **Note** The absolute easiest way to configure wifi on your HeaterMeter is to go to the [[top|Software Installation]] of this page and follow the instructions to download a pre-built image with your wifi credentials already added.
 
-### Wireless Client Setup via config
+### Wireless Client Setup via config files
 
 **Step 1**: Insert your SD card back into your card writer / computer and edit the **config.txt** file located in the top level folder of the card. At the bottom of that file there's now a `## wifi configuration` section.
 ```
