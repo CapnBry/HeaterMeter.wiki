@@ -30,7 +30,7 @@
 
 ## WiFi
 * [[Wireless Adapters]]
-* [[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup-via-config-file-step-by-step-easiest-method]]
+* [[WiFi Setup | HeaterMeter 4.x Software#wireless-client-setup]]
 
 ## Where to purchase?
 * [HeaterMeter Store](https://store.heatermeter.com/)
