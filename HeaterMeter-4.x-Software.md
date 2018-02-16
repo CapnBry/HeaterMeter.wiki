@@ -39,7 +39,7 @@ The stock image includes drivers for any rtl8192cu-based and RT5370 USB wifi ada
 
 **Note** The absolute easiest way to configure wifi on your HeaterMeter is to go to the [[top|Software Installation]] of this page and follow the instructions to download a pre-built image with your wifi credentials already added.
 
-There's now an easy way to set your wifi configuration before you even boot the HeaterMeter for the first time.
+### Wireless Client Setup via config
 
 **Step 1**: Insert your SD card back into your card writer / computer and edit the **config.txt** file located in the top level folder of the card. At the bottom of that file there's now a `## wifi configuration` section.
 ```
