@@ -2,8 +2,6 @@
 
 The easiest method is to download the firmware image from the official [HeaterMeter Downloads](https://heatermeter.com/dl/) site. Be sure to download the firmware appropriate for the Raspberry Pi model you are using. Images are not compatible between device models, but the configuration is. Wifi client credentials can also be automatically configured using this facility, preventing any need for editing the configuration files to get the HeaterMeter on your network.
 
-Unconfigured raw images (with a heatermeter AP mode enabled) can also be downloaded from [the releases directory](https://heatermeter.com/devel/release/bcm2708/).
-
 * **Instructions for Windows**:  
  Download and unzip [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download?source=files) (binary)
 
@@ -46,9 +44,9 @@ The stock image includes drivers for any rtl8192cu-based and RT5370 USB wifi ada
 ##
 ## wifi configuration
 ##
-# SSID (network name)
+# SSID (network name) -- Case-sensitive!
 #wifi_ssid=heatermeter
-# Password for encryption
+# Password for encryption -- Case-sensitive!
 #wifi_password=password
 # Encryption mode psk2 (WPA2-PSK default), psk, wep, none
 #wifi_encryption=psk2
@@ -56,6 +54,8 @@ The stock image includes drivers for any rtl8192cu-based and RT5370 USB wifi ada
 #wifi_mode=ap
 # wifi channel, only used in AP mode
 #wifi_channel=6
+# wifi band 5 GHz (5) or 2.4 GHz (2), only required in AP mode
+#wifi_band=2
 ```
 
 #### Regular wifi client mode with WPA2 security (most common):
@@ -74,7 +74,7 @@ wifi_password=MyWirelessPassword
 
 The configuration takes place at the end of boot, after the network has already been initialized, so you'll see it pop up in the original mode first, then switch to the desired mode. This is because it needs to take place after the configuration restore has occurred (if it is going to). Once the wifi settings are loaded, it will automatically comment out all the wifi values in config.txt so it won't reset them again. 
 
-**Note**: If your wifi SSID or password contains quotes (single ' or double ") then you're going to experience a nightmare trying to get this to work. E.g. your SSID is `"Bryan's Wifi"` = mal tiempo.
+**Note**: If your wifi SSID or password contains quotes (single ' or double ") then you're going to experience a nightmare trying to get this to work. E.g. your SSID is `"Bryan's Wifi"` = a bad time.
 
 ### USB Mass Storage wifi configuration
 
