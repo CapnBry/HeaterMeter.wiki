@@ -1,7 +1,5 @@
 There are two active versions of HeaterMeter, v4.2 (aka 4.2.4) and v4.3 (aka 4.3.3). Both are equivalent in terms of functionality, their only difference is the form factor of the finished device. The largest difference is that v4.2 supports old (original) Raspberry Pi Model B and the v4.3 supports more modern Raspberry Pi.
 
-### No versions of HeaterMeter support the 2018 1.4GHz Pi 3 Model B+ (yet)
-
 # HeaterMeter v4.2
 * Raspberry Pi Model A or B (original), Raspberry Pi Zero / Zero W, or Raspberry Pi Model A+ (with modification)
 * Wider, thinner form factor
@@ -11,7 +9,7 @@ There are two active versions of HeaterMeter, v4.2 (aka 4.2.4) and v4.3 (aka 4.3
 ![HeaterMeter4.2](https://lh3.googleusercontent.com/-q_gR6XiRUJo/U8Pi3gns3gI/AAAAAAAACPE/k1K1xTxHFsETTis8IAKTTC569dzrQC8ZgCCo/s640/IMG_2159.JPG)
 
 # HeaterMeter v4.3
-* Raspberry Pi 3 Model B, Raspberry Pi 2 Model B, Raspberry Pi Model B+, Raspberry Pi Model A+, Raspberry Pi Zero / Zero W
+* Raspberry Pi 3 Model B and 3B+, Raspberry Pi 2 Model B, Raspberry Pi Model B+, Raspberry Pi Model A+, Raspberry Pi Zero / Zero W
 * Narrower, fatter form factor
   * Dimensions: 102mm x 101mm x 36mm (371cm3)
 * Four (4x) discrete buttons
