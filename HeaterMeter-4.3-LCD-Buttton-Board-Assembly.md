@@ -46,8 +46,6 @@ Install the 16 pin shift register into its footprint. This part has a notch on o
 
 **Step 3** Break off 2x 5-pin segments from the **male pin** header strip. To make an accurate *snap*, grip the pin header with needlenose pliers with exactly 5 pins exposed and bend the plastic pin carrier to break off the required number of pins. These pins should be installed such that the small end of the header is inserted into the bottom side of the board, so the longer pins will extend away from the board. To get these to be soldered straight, **solder only one pin lightly**. Then hold the board in your hand, with your finger on the header and touch the soldering iron to the one pin you've soldered. While the solder is hot, wiggle the pins to get them installed at a perfect right angle to the PCB. Once the pins are properly placed, solder the remaining pins first, and then go back and retouch the first pin to assure a good solder joint.
 
-After installing the male pins on the LCD board, install the two 1x5 **female sockets** on the base board using the same method if not done during the Base Board assembly.
-
 [![Step3](https://lh3.googleusercontent.com/-fXygpajnr_4/V5916FLynVI/AAAAAAAAJ3Q/cXuds-uIFaImmCJ9ZPX7CjS-pwe6GS51gCCo/s640/DSC02231.JPG)](https://picasaweb.google.com/lh/photo/RyMYiA99PM151YZU4yWrMdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
 
 ***
