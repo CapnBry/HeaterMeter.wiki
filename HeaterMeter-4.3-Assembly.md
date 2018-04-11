@@ -41,6 +41,20 @@ There are two circuit boards (PCBs) needed to assemble the full HeaterMeter whic
 * DorkBot/OSH Park [cam job](http://heatermeter.com/devel/pcb/hm-4.3/DorkbotBry.cam) or cam output [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434-dorkbot.zip) and [LCD/Button](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD434-dorkbot.zip). Use cam output if you just want a board made with no modifications.
 * Individual PCBs can be ordered from the Official HeaterMeter Store for both [Thermocouple/Thermistor](https://store.heatermeter.com/products/heatermeter-v4-3-thermocouple-pcb-set) or [Four Thermistor](https://store.heatermeter.com/products/heatermeter-v4-3-circuit-board-set-only)
 
+## Prepare the PCBs
+
+The PCBs may arrive with some scrap material around the edges where it has been de-panelized from other boards in the batch. In a few places, this excess material can cause clearance issues with the case so it is best to remove them prior to assembly.
+
+![Image](https://picasaweb.google.com/lh/photo/187AmKNav39OeYAphwBDitMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+
+![Image](https://picasaweb.google.com/lh/photo/NsK1badyyuQvFxc_2cC-UdMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+
+To remove the excess, simply snap off any of the larger bits with a pair of pliers then file or sand the edge lightly to smooth the area flat. An X-Acto knife or razor can also be used. The board material is pretty soft so this shouldn't take more than a few seconds.
+
+![Image](https://picasaweb.google.com/lh/photo/gKcd-Cs-Q4Oe6KqmBW6cL9MTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+
+Do this to **all four edges** of the board to prevent any issues down the road. Once the components are installed it is difficult to trim these bits without damaging the hardware.
+
 ## Assembly
 
 Due to the modular nature of the parts, the build instructions are separated into multiple steps. All photos are available in the [HeaterMeter v4.3 Assembly](https://goo.gl/photos/jB96iHz6Nihtjcvb8) album.
