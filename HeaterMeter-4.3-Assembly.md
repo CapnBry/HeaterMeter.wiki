@@ -31,7 +31,7 @@
 
 There are two circuit boards (PCBs) needed to assemble the full HeaterMeter which can be sourced from your choice of locations. These can be obtained either by finding someone who has extra (they're usually ordered in 3s and you probably only need one) or by ordering your own set. To order your own set, use any online PCB fab service which supports gerber files. [OSH Park](http://oshpark.com/) is the preferred online service for the U.S., due to their quick turnaround, impeccable output, friendly service, and reasonable prices. Just upload the "dorkbot" zip file to their service and pay them. You'll have boards in your hands in about two weeks.
 
-* OSH Park [Base](https://www.oshpark.com/shared_projects/l5aBL3Ai)
+* OSH Park [Base](https://www.oshpark.com/shared_projects/6h0M5IvQ)
 
 ![Base Render](http://heatermeter.com/devel/pcb/hm-4.3/render-base.jpg)
 * OSH Park [LCD/Button](https://www.oshpark.com/shared_projects/c29pZaTC)
