@@ -34,3 +34,12 @@ Active regions indicated in green on the example image are interactable. Anythin
 | Key | Date added | Description | 
 |:---:|------------|-------------|
 | P | 2013-04-19 | Toggle the Pid Internals display (except Internet Explorer, including IE10)
+
+### Peak Information (for PID Tuning)
+The last low and high peak are displayed on the graph when the mouse is close enough to the peak. These and the associated values below are intended to assist PID tuning. 
+
+Also displayed is the period of the oscillation (the time from one high to the next high, or from one low to the next low). The "half" number is the last half of the period (the last low→high, or high→low) - which can be compared to the overall period. For example, if the low→high is short but the high→low is long, then you are probably giving the system too much air and overshooting, or you can't damper the fire enough to bring the temperature back down.
+
+The degree indication to the right of the "half" number is the gain from the last period's high→low to this one. With perfect oscillations where each time the high and low are the same, this is 0. If this number is positive, things are getting more out of control over time. If negative, they are dampening around the setpoint.
+
+<sup>PID Tuning display information from: [https://tvwbb.com/showthread.php?41426-The-Development-Log&p=782530&viewfull=1#post782530](https://tvwbb.com/showthread.php?41426-The-Development-Log&p=782530&viewfull=1#post782530)</sup>
