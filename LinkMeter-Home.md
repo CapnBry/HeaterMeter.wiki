@@ -2,6 +2,7 @@ The LinkMeter Home or Status page displays the current temperature, fan speed an
 ![LinkMeter Home](images/linkmeter-home.png)
 
 ### Display Regions (Purple)
+Note: C and D are swapped in newer versions of the software.
 
 | Letter | Name | Description |
 |--------|------|-------------|
