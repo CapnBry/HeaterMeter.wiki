@@ -42,4 +42,4 @@ Also displayed is the period of the oscillation (the time from one high to the n
 
 The degree indication to the right of the "half" number is the gain from the last period's high→low to this one. With perfect oscillations where each time the high and low are the same, this is 0. If this number is positive, things are getting more out of control over time. If negative, they are dampening around the setpoint.
 
-<sup>PID Tuning display information from: [https://tvwbb.com/showthread.php?41426-The-Development-Log&p=782530&viewfull=1#post782530](https://tvwbb.com/showthread.php?41426-The-Development-Log&p=782530&viewfull=1#post782530)</sup>
+<sup>High/Low Peak explanation from: [https://tvwbb.com/showthread.php?41426-The-Development-Log&p=782530&viewfull=1#post782530](https://tvwbb.com/showthread.php?41426-The-Development-Log&p=782530&viewfull=1#post782530)</sup>
