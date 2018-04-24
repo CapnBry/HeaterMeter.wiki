@@ -7,7 +7,7 @@ Note: C and D are swapped in newer versions of the software.
 | Letter | Name | Description |
 |--------|------|-------------|
 | A | Last Update | The status page automatically updates and this time indicates the last update time. If the number is gray it indicates communication between the browser and LinkMeter is working, and the time is the last time LinkMeter received data from HeaterMeter. If the time is in red, it indicates communication to LinkMeter has failed and the time is the time of the last connection attempt. LinkMeter runs on UTC so the time displayed here is adjusted for your local time. Hovering your mouse over the time will display the full date. |
-| B | Lid Open | If HeaterMeter is in lid open detect mode, the duration remaining is displayed here. Click to toggle lid open mode. |
+| B | Lid Open | If HeaterMeter is in lid open detect mode, the duration remaining is displayed here. While logged in, click to toggle lid open mode. |
 | C | Graph Temperature | This axis is for the temperature of probes degrees. |
 | D | Graph Fan Speed | This axis is the fan speed percent. |
 | E | PID Output % | The current PID output percent is indicated by the size of the bar and the label. There may also be a lighter blue bar inside of the main bar indicating the current blower speed, if max fan speed isn't 100%. The exponential moving average of the output % is displayed as a translucent yellow rectangle "pip" at the correct percentage |
