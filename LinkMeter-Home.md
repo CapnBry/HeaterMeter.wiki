@@ -25,7 +25,7 @@ Active regions indicated in green on the example image are interactable. Anythin
 | 1 | Setpoint | Click to modify the target temperature. A number between 0% and 100% (Add the percent symbol) puts the fan into manual mode. Press ENTER to submit, ESC to cancel. |
 | 2 | Probe Name | Click to change the probe's name on both the HeaterMeter and web interface. Press ENTER to submit, ESC to cancel. |
 | 3 | Graph Legend | Click the box next to the probe name to toggle displaying its data in the graph. Pit and Setpoint can not be removed from the graph |
-| 4 | Graph Tooltip | Mouse over or click the graph to display information from that time. The tooltip snaps to the closest probe point (not setpoint or fan speed). |
+| 4 | Graph Tooltip | Mouse over or click the graph to display information from that time. The tooltip snaps to the closest probe point (not setpoint or fan speed). See also _Peak Information_, below. |
 | 5 | Overview Graph | Zoom in on the top graph by dragging a selection on the lower overview graph. If the selection extends to the right edge of the overview graph, new points added while zoomed will be included in the selection automatically. Single click the overview graph to reset the selection. |
 | 6 | Misc Controls | Toggle fan display of fan speed, set graph range, login (and return to home screen) or configuration (login and go to configuration page) |
 
