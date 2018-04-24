@@ -33,7 +33,7 @@ Active regions indicated in green on the example image are interactable. Anythin
 
 | Key | Date added | Description | 
 |:---:|------------|-------------|
-| P | 2013-04-19 | Toggle the Pid Internals display (except Internet Explorer, including IE10)
+| P | 2013-04-19 | Toggle the PID Internals display (except Internet Explorer, including IE10)
 
 ### Peak Information (for PID Tuning)
 The last low and high peak are displayed on the graph when the mouse is close enough to the peak. These and the associated values below are intended to assist PID tuning. 
