@@ -1,10 +1,13 @@
-These are some basic problems. For anything not covered here, go to the HeaterMeter online community on [The Virtual Weber Bulletin Board tvwbb.com](http://tvwbb.com/forumdisplay.php?85-LinkMeter-v2-Homebrew-BBQ-Controller).
+These are some basic problems. For anything not covered here, go to the HeaterMeter online community on [The Virtual Weber Bulletin Board tvwbb.com](http://tvwbb.com/forumdisplay.php?85-LinkMeter-v2-Homebrew-BBQ-Controller). For most troubleshooting, using the rPi USB power input is preferred in order to avoid the chance of subjecting the rPi to 12V which will definitely fry components on it.
 
-For most troubleshooting, using the rPi USB power input is preferred in order to avoid the chance of subjecting the rPi to 12V which will definitely fry components on it.
-[![HM Voltages](https://lh4.googleusercontent.com/-1Sk7bT4tkSw/U9VAbbI1o7I/AAAAAAAACNI/YheMrXYGSO4/s640/hm-424.png)](https://picasaweb.google.com/lh/photo/dWWu3FAzsexs98s1SZpdxNMTjNZETYmyPJy0liipFm0?feat=embedwebsite)
+[HeaterMeter v4.2](https://heatermeter.com/devel/pcb/hm-4.2/) Voltages / Board / Schematics (assumes microcontroller is operational)[![HM Voltages](https://heatermeter.com/devel/pcb/hm-4.2/HeaterMeter424V-thumb.png)](https://heatermeter.com/devel/pcb/hm-4.2/HeaterMeter424V.png)
+
+[HeaterMeter v4.3](https://heatermeter.com/devel/pcb/hm-4.3/) Voltages / Board / Schematics (assumes microcontroller is operational)
+[![HM43BaseVolts](https://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434BaseV-thumb.png)](https://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434BaseV.png)
+[![HM43LCDVolts](https://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter433LcdV-thumb.png)](https://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter433LcdV.png)
 
 ### I built the whole thing, but nothing happened when I plugged it in.
-* Start by ensuring you can connect to openwrt on your Raspberry Pi [See HeaterMeter 4.x Software](HeaterMeter 4.x Software#configuration)
+* Start by ensuring you can connect to openwrt on your Raspberry Pi see [HeaterMeter 4.x Software](HeaterMeter 4.x Software#configuration)
 * If you can connect to the Raspberry Pi, look at the system log (Configuration -> Status -> System Log) to see if your heatermeter was recognized.
 
 ### openwrt says my heatermeter wasn't found
