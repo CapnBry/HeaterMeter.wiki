@@ -163,7 +163,10 @@ pn0 to Pit = OK
 Done!
 ~~~
 
-Example cURL requests: `curl --data "sp=250&pn0=Pit&apikey=XXXX" http://heatermeter.local/luci/lm/set` or `curl --data "sp=250&pn0=Pit" http://heatermeter.local/luci/lm/set?apikey=XXXX` or for just a single parameter `curl --data "value=250" http://heatermeter.local/luci/lm/set/sp?apikey=XXXX`
+Example cURL requests:
+  * `curl --data "sp=250&pn0=Pit&apikey=XXXX" http://heatermeter.local/luci/lm/api/config`
+  * identical to first `curl --data "sp=250&pn0=Pit" http://heatermeter.local/luci/lm/api/config?apikey=XXXX`
+  * just a single parameter `curl --data "value=250" http://heatermeter.local/luci/lm/api/config/sp?apikey=XXXX`
 
 ## AVR Firmware Upload
 
