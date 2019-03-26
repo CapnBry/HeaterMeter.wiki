@@ -203,14 +203,23 @@ data: {"time":1405429471,"set":65,"lid":34,...}
 
 ## Historical Data
 
-Graph data is in CSV format and is accessible from the URI `/luci/lm/hist`. The fields are UNIX timestamp, Setpoint, Probe 0, Probe 1, Probe 2, Probe 3, Lid Open. Probe fields can be "nan" if no probe was inserted at the time. Requesting the data with no parameters will autoscale and return the best range of data to fit the amount stored in the database. Adding the `nancnt=X` parameter to the query can adjust the range.
+Graph data is in CSV format and is accessible from the URI `/luci/lm/hist`. Fields are:
+* [UNIX timestamp](https://en.wikipedia.org/wiki/Unix_time) - number of seconds since Jan 1, 1970 [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) (no timezone)
+* Setpoint or nan if manual mode
+* Probe 0 temperature
+* Probe 1 temperature
+* Probe 2 temperature
+* Probe 3 temperature
+* If positive, the PID output percentage or manual output percentage. If negative, Lid Open Cooldown remaining.
 
-|nancnt|Range|
-|------|-----|
-|460|1 hour|
-|360|6 hours|
-|240|12 hours|
-|0|24 hours|
+Probe fields can be "nan" if no probe was inserted at the time. Requesting the data with no parameters will autoscale and return the best range of data to fit the amount stored in the database. Adding the `nancnt=X` parameter to the query can adjust the range. The value in each field is the average over the time interval.
+
+|nancnt|Range|Interval per line|
+|------|-----|--------|
+|460|1 hour|10 seconds|
+|360|6 hours|60 seconds / 1 minute|
+|240|12 hours|120 seconds / 2 minutes|
+|0|24 hours|180 seconds / 3 minutes|
 
 ~~~
 1405344600,65,94.043333333333,nan,44.475555555556,82.325555555556,0
