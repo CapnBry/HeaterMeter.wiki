@@ -38,6 +38,7 @@
     * [[Thermistor]] The 'Ambient' temperature sensor is way off.
     * [[Serial checksum errors]] How many serial errors is too many errors?
     * [[HeaterMeter Device Registration]] How to find HeaterMeter on your network (v12+)
+    * [[Max Blower Power]] What is the maximum allowed power draw of the HeaterMeter blower?
 * [[Basic Troubleshooting]]
 
 ### Forums
