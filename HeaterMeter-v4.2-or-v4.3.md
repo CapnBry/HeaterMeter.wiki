@@ -24,9 +24,10 @@ For the Raspberry Pi, if you have a MicroCenter store location near you, the che
 I'd recommend the Zero W if you can get one and can live without wired Ethernet just because it saves a buncha money. If you get the Zero W, note that it doesn't include the pins needed to connect it to anything so you'll also need to pick up male header (0.1"/2.54mm pinheader, in 1x40 or 2x20 or 2x13 arrangement). I believe MicroCenter sells those and they're also up on the official store, or eBay has a thousand listings for them.
 
 ## Raspberry Pi B Confusion
-Note that there are many Raspberry Pi boards with the "B" model designation. Verify the model number (1, 2, 3) and letter (B, B+)
+Note that there are many Raspberry Pi boards with the "B" model designation. Verify the model number (1, 2, 3, 4) and letter (B, B+)
 * Raspberry Pi 1 B (original) - HeaterMeter 4.2
 * Raspberry Pi 1 B+ - HeaterMeter 4.3
 * Raspberry Pi 2 B - HeaterMeter 4.3
 * Raspberry Pi 3 B (wifi) - HeaterMeter 4.3
 * Raspberry Pi 3 B+ (2018 dual band wifi) - HeaterMeter 4.3
+* Raspberry Pi 4 B (2019) - NOT SUPPORTED YET
