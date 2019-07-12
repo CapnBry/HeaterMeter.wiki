@@ -1,4 +1,5 @@
 ### Software TODO list
+* When wifi can't connect, toast a message to the LCD. Maybe do a network scan and see if the network is even seen / is the right security?
 * Add heatmap display of probes for visualization of grill temperature
 * Add time autosync on login for people working without an internet connection
 * Can Flot color the lines via CSS? Will allow CSS overrides.
