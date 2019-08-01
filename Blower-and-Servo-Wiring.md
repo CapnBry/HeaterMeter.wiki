@@ -7,7 +7,8 @@ The HeaterMeter output is a standard RJ45 connector. This interface was chosen d
 * Blower power (red) to Pin 5 (white/blue)
 * Servo power (red) to Pin 3 (white/green)
 * Servo signal (yellow) to Pin 6 (green)
-* Assumes a standard Ethernet straight through cable with 568B pinout (white/orange and orange on pins 1 and 2)
+
+*Assumes a standard Ethernet straight through cable with 568B pinout (white/orange and orange on pins 1 and 2)*
 
 ### Blower
 
