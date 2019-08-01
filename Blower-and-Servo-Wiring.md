@@ -2,6 +2,13 @@ The HeaterMeter output is a standard RJ45 connector. This interface was chosen d
 
 [![Image](http://i.imgur.com/ByE3oXj.png)](http://imgur.com/ByE3oXj)
 
+### Quick Reference
+* Servo ground (brown) and blower ground (black) together to Pin 4 (blue)
+* Blower power (red) to Pin 5 (white/blue)
+* Servo power (red) to Pin 3 (white/green)
+* Servo signal (yellow) to Pin 6 (green)
+* Assumes a standard Ethernet straight through cable with 568B pinout (white/orange and orange on pins 1 and 2)
+
 ### Blower
 
 The center two wires are +12V Blower and Ground, so this connection can be made with a 2 conductor phone cord, 4 conductor phone cord, or ethernet cable. On a standard ethernet cable the center wires are always blue and blue/white. To attach the blower, just cut one end off the cable and connect what were the center two wires to the blower's red (+12V) and black (Ground) wires. If you have a third blue wire on your fan (RPM sense) just cut it off as HeaterMeter does not provide RPM monitoring. A little heatshrink tubing makes a really nice connection. 
