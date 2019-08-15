@@ -12,7 +12,7 @@ There are two active versions of HeaterMeter, v4.2 (aka 4.2.4) and v4.3 (aka 4.3
 # HeaterMeter v4.3
 * Raspberry Pi 3 Model B, 3A+, and 3B+ (snapshot firmware only), Raspberry Pi 2 Model B, Raspberry Pi Model B+, Raspberry Pi Model A+, Raspberry Pi Zero / Zero W
 * Narrower, fatter form factor
-  * Dimensions: 102mm x 101mm x 36mm (371cm3)
+  * Dimensions: 100mm x 101mm x 36mm (363cm3)
 * Four (4x) discrete buttons
 * Slightly more expensive due to dual stacked PCB design
 
