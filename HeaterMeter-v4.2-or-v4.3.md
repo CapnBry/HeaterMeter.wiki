@@ -30,4 +30,4 @@ Note that there are many Raspberry Pi boards with the "B" model designation. Ver
 * Raspberry Pi 2 B - HeaterMeter 4.3
 * Raspberry Pi 3 B (wifi) - HeaterMeter 4.3
 * Raspberry Pi 3 B+ (2018 dual band wifi) - HeaterMeter 4.3
-* Raspberry Pi 4 B (2019) - NOT SUPPORTED YET
+* Raspberry Pi 4 B (2019) - NOT SUPPORTED
