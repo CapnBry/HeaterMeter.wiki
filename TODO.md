@@ -1,4 +1,5 @@
 ### Software TODO list
+* A way to manually control the damper disconnected from the PID loop [1](https://tvwbb.com/showthread.php?63364-Feature-idea-(hardware-and-software-necessary)&p=701792&viewfull=1#post701792).
 * When wifi can't connect, toast a message to the LCD. Maybe do a network scan and see if the network is even seen / is the right security?
 * Add heatmap display of probes for visualization of grill temperature
 * Add time autosync on login for people working without an internet connection
