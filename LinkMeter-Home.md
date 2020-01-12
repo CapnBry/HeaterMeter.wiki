@@ -33,6 +33,7 @@ Active regions indicated in green on the example image are interactable. Anythin
 
 | Key | Date added | Description | 
 |:---:|------------|-------------|
+| N | 2020-01-10 | Turn on Noise dump information (takes 5 seconds to take effect)
 | P | 2013-04-19 | Toggle the PID Internals display (except Internet Explorer, including IE10)
 
 ### Peak Information (for PID Tuning)
