@@ -22,6 +22,7 @@
     * [[LCD Color Gallery]]
 * Installation
     * [[HeaterMeter 4.x Software]]
+    * [[Upgrading HeaterMeter Software]]
     * [[Building OpenWrt from Source]] (not necessary if using pre-built image)
 * User Guide
     * [[Heatermeter Operation]]
