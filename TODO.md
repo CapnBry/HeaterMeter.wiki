@@ -1,4 +1,5 @@
 ### Software TODO list
+* Alarm for max output over X for Y duration (for when fire is going out). [Idea](https://tvwbb.com/threads/feature-request-max-output-alarm.67087/)
 * A way to manually control the damper [disconnected from the PID loop](https://tvwbb.com/threads/feature-idea-hardware-and-software-necessary.63364/#post-701792).
 * When wifi can't connect, toast a message to the LCD. Maybe do a network scan and see if the network is even seen / is the right security?
 * Add heatmap display of probes for visualization of grill temperature
