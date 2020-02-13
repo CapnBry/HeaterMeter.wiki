@@ -43,7 +43,7 @@
 * [[Basic Troubleshooting]]
 
 ### Forums
-The HeaterMeter online community is hosted on [The Virtual Weber Bulletin Board tvwbb.com](http://tvwbb.com/forumdisplay.php?85-HeaterMeter-DIY-BBQ-Controller).
+The HeaterMeter online community is hosted on [The Virtual Weber Bulletin Board tvwbb.com](https://tvwbb.com/forums/heatermeter-diy-bbq-controller.85/).
 
 ### Older but Still-Relevant Information
   * [[HeaterMeter 4.1 Hardware]]
