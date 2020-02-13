@@ -16,8 +16,7 @@
     * GZIP it?
     * Only get CFs that are used?
     * Download / upload?
-* Support more precise SRTP ("Long PID") where the output controller operates independently of the the measuring loop. Make the fan run at "MIN SPEED" for percent * 100 ms * MINSPEED/100
-    * Support on-the-fly PID period
+* Support on-the-fly PID period for faster/slower updates?
 * Archive library.  Text file associated with each item
     * Snapshot HeaterMeter JSON config when archiving, for probe names and ability to reuse HM config
     * Date / Time, duration
