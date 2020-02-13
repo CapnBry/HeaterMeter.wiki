@@ -1,10 +1,9 @@
 ### Software TODO list
-* Alarm for max output over X for Y duration (for when fire is going out). [Idea](https://tvwbb.com/threads/feature-request-max-output-alarm.67087/)
+* Icon on home page to indicate if alarm high or low is enabled
 * A way to manually control the damper [disconnected from the PID loop](https://tvwbb.com/threads/feature-idea-hardware-and-software-necessary.63364/#post-701792).
 * When wifi can't connect, toast a message to the LCD. Maybe do a network scan and see if the network is even seen / is the right security?
 * Add heatmap display of probes for visualization of grill temperature
 * Add time autosync on login for people working without an internet connection
-* Can Flot color the lines via CSS? Will allow CSS overrides.
 * Add ability to upload custom background image via usercss page.
 * Output manual fan percentage instead of setpoint in serial stream?
 * Make one probe a "Wet bulb" temperature for [calculating humidity](http://easycalculation.com/weather/dewpoint-humidity-calculator.php)
@@ -52,7 +51,7 @@
 * Alarms
     * Chrome To Phone / C2DM / GCM message
     * Elaped time notify
-    * Low fuel alarm - if not in startup mode and average output is greater than or equal to x% for y sec sound alarm.
+    * Low fuel alarm - if not in startup mode and average output is greater than or equal to x% for y sec sound alarm. [Discusson](https://tvwbb.com/threads/feature-request-max-output-alarm.67087/)
 * Unknown probe Steinhart webui
 * Easier initial setup
     * Captive portal if in AP mode.
