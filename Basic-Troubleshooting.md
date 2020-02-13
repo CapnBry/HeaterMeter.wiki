@@ -1,4 +1,4 @@
-These are some basic problems. For anything not covered here, go to the HeaterMeter online community on [The Virtual Weber Bulletin Board tvwbb.com](http://tvwbb.com/forumdisplay.php?85-LinkMeter-v2-Homebrew-BBQ-Controller). For most troubleshooting, using the rPi USB power input is preferred in order to avoid the chance of subjecting the rPi to 12V which will definitely fry components on it.
+These are some basic problems. For anything not covered here, go to the HeaterMeter online community on [The Virtual Weber Bulletin Board tvwbb.com](https://tvwbb.com/forums/heatermeter-diy-bbq-controller.85/). For most troubleshooting, using the rPi USB power input is preferred in order to avoid the chance of subjecting the rPi to 12V which will definitely fry components on it.
 
 [HeaterMeter v4.2](https://heatermeter.com/devel/pcb/hm-4.2/) Voltages / Board / Schematics (assumes microcontroller is operational)[![HM Voltages](https://heatermeter.com/devel/pcb/hm-4.2/HeaterMeter424V-thumb.png)](https://heatermeter.com/devel/pcb/hm-4.2/HeaterMeter424V.png)
 
