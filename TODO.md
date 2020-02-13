@@ -1,5 +1,4 @@
 ### Software TODO list
-* Icon on home page to indicate if alarm high or low is enabled
 * A way to manually control the damper [disconnected from the PID loop](https://tvwbb.com/threads/feature-idea-hardware-and-software-necessary.63364/#post-701792).
 * When wifi can't connect, toast a message to the LCD. Maybe do a network scan and see if the network is even seen / is the right security?
 * Add heatmap display of probes for visualization of grill temperature
