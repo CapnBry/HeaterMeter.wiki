@@ -22,5 +22,5 @@ The Pi firmware version is listed on the top left corner of every page in the we
 ## What happens if I select the wrong target board?
 If the wrong target is downloaded and flashed, your HeaterMeter's Pi will stop booting, although the HeaterMeter will operate as normal. Once in this state, there is nothing that can be done to recover apart from removing the SD card and flashing it on a separate computer again, as if this was a first time installation.
 
-## What about Reset config? from the device LCD menu?
+## What about `Reset config?` from the device LCD menu?
 If set to "Yes" and the screen is exited, both the HeaterMeter's device configuration will be reset, as well as everything on the Pi. This resets everything back to defaults, including the network configuration. The wifi will be set to AP mode with the network name (SSID) of heatermeter. To just reset the HeaterMeter device configuration and not the Pi, remove the HeaterMeter from the Raspberry Pi before performing the `Reset config?` and it won't be able to touch the Pi's configuration.
