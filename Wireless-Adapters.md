@@ -21,6 +21,7 @@
 * WU715N 150Mbps Mini (found on [eBay](http://www.ebay.com/sch/i.html?_trksid=p2050601.m570.l1313.TR0.TRC0.H0.XWU715N&_nkw=WU715N&_sacat=0&_from=R40))
 * Panda Ultra Wireless N 150Mbps PAU03 [$11 Amazon](https://www.amazon.com/Panda-Ultra-Wireless-Adapter-150Mbps/dp/B00762YNMG/ref=as_sl_pc_ss_til?tag=httpcapnbrnet-20&linkCode=w01&linkId=3I46JE4C6DOYRM6F&creativeASIN=B00762YNMG)
 * EDUP EP-N8531 Nano 150Mbs [$7 Amazon](https://www.amazon.com/150Mbps-Wireless-Network-Adapter-802-11/dp/B00MO8JL0G/ref=as_sl_pc_ss_til?tag=httpcapnbrnet-20&linkCode=w01&linkId=XPM2BKET4WQDQOOU&creativeASIN=B00MO8JL0G)
+* LOTEKOO CT-29992 150Mbps USB WiFi Adapter [$8 Amazon](https://www.amazon.com/dp/B06Y2HKT75/ref=cm_sw_em_r_mt_dp_U_.ZcsEbXMW6Z6E)
 
 ### Ralink RT5370 Sometimes
 
