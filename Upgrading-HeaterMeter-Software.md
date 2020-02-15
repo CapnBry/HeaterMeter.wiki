@@ -15,7 +15,13 @@ Long story short: Use the snapshot. Snapshots are the current next release under
 ## AVR vs Pi firmware
 There are two firmware packages that comprise the system. One is the HeaterMeter microcontroller's software, which actually does all the work of measuring temperatures and doing the grill control. This is the **AVR Firmware**. The second firmware is the Pi firmware that stores the database, provides the webui, and handles alarm notifications. This is referred to as simply **Firmware**, and includes a bundled AVR Firmware which was the most recent at the time the Firmware image was created. 
 
-Upgrading the Firmware always upgrades the AVR Firmware as well, but upgrading the AVR Firmware doesn't to anything to the Pi Firmware. They are separated in the webui because the AVR Firmware is more frequently updated and usually does not require the Pi Firmware to be upgraded too, which takes a lot longer. So, if you are already running a fully working HeaterMeter / LinkMeter Pi image and just want to install the latest software (Pi firmware and AVR firmware), you only need to upgrade the Pi firmware.  
+### Do I need to update the AVR firmware manually?
+Typically, no. Upgrading the Firmware always upgrades the AVR Firmware as well, but upgrading the AVR Firmware doesn't do anything to the Pi Firmware. They are separated in the webui because the AVR Firmware is more frequently updated and usually does not require the Pi Firmware to be upgraded too, which takes a lot longer. Manually updating the AVR Firmware is normally only done by those wanting to stay up to date with the absolute latest snapshots or when someone in the forum suggests trying the latest AVR Firmware to address a reported issue. So, if you are already running a fully working HeaterMeter / LinkMeter Pi image and just want to install the latest software (Pi firmware and AVR firmware), you only need to upgrade the Pi firmware as previously described in Quick Start.  
+
+If you must manually update the AVR Firmware: 
+* In the HeaterMeter webui navigate to LinkMeter -> AVR Firmware. 
+* Choose the "Online repository" option and select the snapshot or release heatermeter.hex of choice.
+* Flash! and wait a few seconds.  You should see the output end with 'Update successful; Starting LinkMeter OK'
 
 ## How do I know what version I am on?
 The AVR firmware version is listed on the LinkMeter -> Configuration page under the HeaterMeter Information section, Version item.
