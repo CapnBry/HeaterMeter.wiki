@@ -155,9 +155,9 @@ ucid |  HeaterMeter version
 ## MSMTP Configuration
 The mail transfer agent "msmtp" must be configured before any of the sendmail (email/SMS) commands will work. The web interface for this is under Services -> SMTP. If you prefer editing files, edit `/etc/msmtprc` with the information appropriate for your mail server
 
-### Using the HeaterMeter mail relay
+### Using the HeaterMeter mail relay (NOT WORKING)
 
-HeaterMeter provides a mail gateway for use sending your device to any email server, without degrading your account security in any way. To configure this, use the following settings. All fields listed below are **required** do not make any changes.
+I am no longer able to provide an email relay. ~~HeaterMeter provides a mail gateway for use sending your device to any email server, without degrading your account security in any way. To configure this, use the following settings. All fields listed below are **required** do not make any changes.~~
 
   * Server host name or IP: heatermeter.com
   * Server port number: 587
