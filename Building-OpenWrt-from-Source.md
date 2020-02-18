@@ -43,7 +43,7 @@ Finally, the following will build everything
 $ make -j1 V=s 
 ```
     
-The firmware image will be built to `~/openwrt/bin/targets/brcm2708/brcm2708/l3d3-brcm2708-brcm2708-rpi-squashfs-sdcard.img`
+The firmware image will be built to `~/openwrt/bin/targets/brcm2708/brcm2708/lede-brcm2708-brcm2708-rpi-squashfs-sdcard.img`
 
 ## Building just the LinkMeter package
 You'll still need the full OpenWrt build environment created from the above steps, but recompiling just the LinkMeter package can be done (from ~/openwrt)
