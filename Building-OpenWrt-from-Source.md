@@ -32,7 +32,7 @@ You'll still need the full OpenWrt build environment created from the above step
 
 `make package/linkmeter/compile`
 
-The package will be built to `~/openwrt/bin/brcm2708/package/linkmeter_*_brcm2708.ipk`
+The package will be built to `~/openwrt/bin/targets/brcm2708/package/linkmeter_*_brcm2708.ipk`
 
 # Building OpenWrt (for WRT54GL)
 The Linksys WRT54GL target had to be frozen during the OpenWrt development cycle. The release version of Attitude Adjustment requires too much memory to run in the 16MB available on the device. You can however build  it using the same method, however the platform and SVN source URL are different
