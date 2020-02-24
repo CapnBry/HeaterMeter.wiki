@@ -228,7 +228,10 @@ HeaterMeter supports sending push notifications without configuring MSMTP / emai
   * Check the "Push" checkbox next to which alarms you want to send push notifications, and Save & Apply
   
 ### Pushover
-[Pushover](https://pushover.net/) is only slightly more complicated
+[Pushover](https://pushover.net/) is only slightly more complicated, but lets you assign this fancy icon to the notifications.
+
+![Pushover Icon](images/bbq-bw-color-75px.png)  
+
   * Create a pushover account
   * Install the pushover app on your phone
   * On the pushover website, go to [Apps & Plugins](https://pushover.net/apps)
@@ -237,4 +240,3 @@ HeaterMeter supports sending push notifications without configuring MSMTP / emai
   * Copy the "API Token/Key" from pushover into the Application API token/key field in the HeaterMeter webui under Alarms -> Push Notifications
   * Back on the pushover website, copy "Your user key" from the main page into the "User key" field in HeaterMeter
   * Check the "Push" checkbox next to which alarms you want to send push notifications, and Save & Apply
-  ![Pushover Icon](images/bbq-bw-color-75px.png)  
