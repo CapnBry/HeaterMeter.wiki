@@ -216,10 +216,10 @@ user yourname@hotmail.com
 password password
 ~~~
 
-## Push Notifications
+# Push Notifications
 HeaterMeter supports sending push notifications without configuring MSMTP / email, with a couple of services.
 
-### Pushbullet
+## Pushbullet
 [Pushbullet](https://www.pushbullet.com/) is easiest to configure.
   * Create a pushbullet account
   * Install the pushbullet app on your phone
@@ -227,7 +227,7 @@ HeaterMeter supports sending push notifications without configuring MSMTP / emai
   * Paste the Access Token into the field in the HeaterMeter webui under Alarms -> Push Notifications
   * Check the "Push" checkbox next to which alarms you want to send push notifications, and Save & Apply
   
-### Pushover
+## Pushover
 [Pushover](https://pushover.net/) is only slightly more complicated, but lets you assign this fancy icon to the notifications.
 
 ![Pushover Icon](images/bbq-bw-color-75px.png)  
