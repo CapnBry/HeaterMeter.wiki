@@ -38,8 +38,9 @@ $ make oldconfig
 ```
 
 
-Finally, the following will build everything
+Finally, the following will pre-fetch all sources and then build everything. 
 ```
+$ make download
 $ make -j1 V=s 
 ```
     
