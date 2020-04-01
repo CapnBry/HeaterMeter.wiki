@@ -14,7 +14,7 @@ Increase or decrease the fan speed based on **change in temperature**. That is, 
 Anti-windup is a method for preventing the integral term from building up while the pit is "out of controllable range". The pit it considered uncontrolled when the fan is running at 0% or 100%. It is assumed when the fan is running full speed or not at all that the error in the system is larger than we are currently compensating for. Consider when you first start the BBQ and the temperature is 100F, setpoint 225F. The integral term will increase by I x 125% every second as the BBQ heats up. By the time temperature has reached 225F, the integral term would have accumulated so much error that the fan will keep running at 100% essentially one second for every second it was below temperature.
 
 ## Bias
-Because our Integral term can only be accumulated while the fan is running (greater than 0%) HeaterMeter uses a fourth parameter called the bias. The bias parameter allows the integral term to decrease even if the current temperature is above the setpoint.
+(Removed in 2015) Because our Integral term can only be accumulated while the fan is running (greater than 0%) HeaterMeter used to use a fourth parameter called the bias. The bias parameter allowed the integral term to decrease even if the current temperature is above the setpoint. Bias was removed from the HeaterMeter algorithm around 2015 as it wasn't needed and made tuning more difficult.
 
 ## Pseudocode
     error = setpoint - temperature
