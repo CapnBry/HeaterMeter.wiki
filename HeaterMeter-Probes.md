@@ -2,6 +2,16 @@ HeaterMeter uses resistive thermistor-based probes due to their availability and
 
 Use the [Probe Range Comparison Tool](http://capnbry.net/linkmeter/adctherm/) to compare ranges of the probe types. The standard HeaterMeter build uses 10000 (10k) ohm resist.
 
+## Your Existing Probes
+
+*I have these old probes from my ____, can I just use them?*
+
+If they are from one of the devices listed below, that section should answer your question. If they are from anything else, then **it is likely they will not** or need new coefficients calculated.
+
+Thermistors come in a staggering array of options, so it is unlikely that the exact same model would be used across different manufacturers even if the plug is the same. Adding to the confusion is the fact that at room temperature (25C), many thermistors will read the same temperature. This is due to **one** of their parameters being the same, but thermistors have complex temperature response curves. You can not simply "add 10 degrees" to make one line up with another-- they will only line up at a single temperature.
+
+If you have existing probes, it makes sense to at least try them. I can't think of any way a HeaterMeter could be damaged by using an unknown probe. Do not simply check them at room temperature though, compare them both at room temperature and submerged in boiling water. If they read within 0.5-1.0C at both temperatures, then odds are you're good to go. If one of the two temperatures is wrong, you will need to determine new coefficients for them by obtaining a datasheet from the manufacturer or by doing your own correlation analysis.
+
 ## Thermoworks Pro-Series
 
 **Highly Recommended**
