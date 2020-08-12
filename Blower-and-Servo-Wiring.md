@@ -1,6 +1,7 @@
 The HeaterMeter output is a standard RJ45 connector. This interface was chosen due to the ubiquity of cables which fit into this jack. Wiring a blower and optional servo connection can be done with virtually any ethernet or phone cable.
 
 [![Image](http://i.imgur.com/ByE3oXj.png)](http://imgur.com/ByE3oXj)
+![Blower-KeyStone-Wiring](images/blower-keystone-wiring.jpg)
 
 ### Quick Reference
 * Servo power (red) to Pin 3 (white/green)
