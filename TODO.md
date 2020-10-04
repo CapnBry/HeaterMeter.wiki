@@ -1,6 +1,9 @@
 ### Software TODO list
+* Startup/recovery derivative integral cut. Make the integral cut when setpoint is achieved dynamic based on temperature derivative
+* Input temperature PT1 filter (configurable 1/Hz).
+* PID output PT1 filter, or maybe just on the D term? (configurable)
+* Linear regression temperature derivative. Track pit temperature change on Pi side and do a linear curve fit to use for D term instead of using moving average. Maybe even having a slider for full MA to full LR mixing.
 * Allow 24H time display on home page
-* Allow ramp mode to use more than one probe, use checkboxes instead of dropdown, average all selected probe values.
 * A way to manually control the damper [disconnected from the PID loop](https://tvwbb.com/threads/feature-idea-hardware-and-software-necessary.63364/#post-701792).
 * When wifi can't connect, toast a message to the LCD. Maybe do a network scan and see if the network is even seen / is the right security?
 * Add heatmap display of probes for visualization of grill temperature
