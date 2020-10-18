@@ -1,4 +1,5 @@
 ### Software TODO list
+* Early LID mode exit. When Lid mode minimum time has expired, watch for dT being negative, then dT being positive (lid closed, pit self-recovering), then going negative again (self-recovery peaked). At that point, end Lid mode because that is as far as it will self-recover and needs stoking.
 * Startup/recovery derivative integral cut. Make the integral cut when setpoint is achieved dynamic based on temperature derivative
 * Input temperature PT1 filter (configurable 1/Hz).
 * PID output PT1 filter, or maybe just on the D term? (configurable)
