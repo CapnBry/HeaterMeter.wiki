@@ -1,5 +1,5 @@
 ### Software TODO list
-* Early LID mode exit. When Lid mode minimum time has expired, watch for dT being negative, then dT being positive (lid closed, pit self-recovering), then going negative again (self-recovery peaked). At that point, end Lid mode because that is as far as it will self-recover and needs stoking.
+* In Progress (LidTrack) Early LID mode exit. When Lid mode minimum time has expired, watch for dT being negative, then dT being positive (lid closed, pit self-recovering), then going negative again (self-recovery peaked). At that point, end Lid mode because that is as far as it will self-recover and needs stoking.
 * Startup/recovery derivative integral cut. Make the integral cut when setpoint is achieved dynamic based on temperature derivative
 * Input temperature PT1 filter (configurable 1/Hz).
 * PID output PT1 filter, or maybe just on the D term? (configurable)
@@ -10,7 +10,6 @@
 * Add heatmap display of probes for visualization of grill temperature
 * Add time autosync on login for people working without an internet connection
 * Add ability to upload custom background image via usercss page.
-* Output manual fan percentage instead of setpoint in serial stream?
 * Make one probe a "Wet bulb" temperature for [calculating humidity](http://easycalculation.com/weather/dewpoint-humidity-calculator.php)
 * Light web page setpoint setting going to login page again
 * Ability to set the colors of the LEDs in the web interface? Can store in uci file
