@@ -79,3 +79,5 @@ The configuration takes place at the end of boot, after the network has already 
 ### USB Mass Storage wifi configuration
 
 A USB mass storage device (USB stick) can also be used to configure the wifi on bootup. The boot process looks for a config.txt file on the USB stick with the same format as above. Copy / paste the example above, edit it to match your network settings, and save it to your USB stick as config.txt. Insert the USB stick into the Pi and boot. Compared to the normal config.txt processing, the configuration here is not disabled after use so the same USB stick can be used over and over. This is also an easy way to switch between AP mode and client mode without needing to access the microsd card.
+
+Be sure the flash drive is formatted FAT32 and **not** NTFS or it will not be able to be read and none of this will work.
