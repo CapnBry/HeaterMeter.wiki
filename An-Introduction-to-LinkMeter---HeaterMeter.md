@@ -17,12 +17,13 @@ Cost for a pretty standard build with RaspberryPi (LinkMeter), SD card, wifi, po
 
 |Description|Cost|
 |-----------|----|
-|Mouser Parts|$56+$5 shipping|
-|HeaterMeter PCB|$13|
+|Mouser Parts|$60|
+|Blower|$12|
+|HeaterMeter PCB|$8|
 |RaspberryPi|$12 (Zero W) or $37 (Pi 3)|
 |4GB SD Card|$5|
 |At least one probe|$15|
-|12V Power adapter|$11|
+|12V Power adapter|$12|
 |Ethernet cable|$1|
-|Case|$20 (or 3D print your own)|
-|Total|$138-163|
+|Case|$15 (or 3D print your own)|
+|Total|$140-165|
