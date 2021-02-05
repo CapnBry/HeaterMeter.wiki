@@ -6,10 +6,11 @@ This list may not always be fully up to date. The JSON data is pretty self-expla
 
 LinkMeter includes support for autodiscovery of devices via the ZeroConf/mDNS/DNS-SD (Bonjour/Avahi) protocol. The service is advertised as an _http._tcp (Web Site) service with the name `HeaterMeter BBQ Controller on %h` where %h is the hostname. The txt record contains a path key which is the URI of the LinkMeter webpage. All REST API functions are under the URI /luci/lm/api
 
-A second method of finding devices on the user's network is to query the HeaterMeter Device Registry by GETing the URL `https://heatermeter.com/devices/?fmt=json`. A JSON object will be returned which lists the internal IP addresses for interfaces on the device. This list will only be populated if the request is made from the same public IP address as the device (they are both NATed through the same home router). That is, if the request is made from the cellphone network and the device is on home wifi, the device will not be found. Look through the interface list for an IP address with a non-zero packet count. Multiple devices may be found as illustrated below.
+A second method of finding devices on the user's network is to query the HeaterMeter Device Registry by GETing the URL `https://heatermeter.com/devices/?fmt=json`. A JSON object will be returned which lists the internal IP addresses for interfaces on the device. This list will only be populated if the request is made from the same public IP address as the device (they are both NATed through the same home router). That is, if the request is made from the cellphone network and the device is on home wifi, the device will not be found. Look through the interface list for an IP address with a non-zero packet count, or use the **guess** key to use server's best guess. Multiple devices may be found as illustrated below.
 ~~~
 {
   "ip": "47.198.193.115",
+  "guess": "192.168.2.16",
   "total": {
     "all": 2006,
     "week": 244,
