@@ -29,17 +29,15 @@
 
 ## HeaterMeter PCB
 
-There are two circuit boards (PCBs) needed to assemble the full HeaterMeter which can be sourced from your choice of locations. These can be obtained either by finding someone who has extra (they're usually ordered in 3s and you probably only need one) or by ordering your own set. To order your own set, use any online PCB fab service which supports gerber files. [OSH Park](http://oshpark.com/) is the preferred online service for the U.S., due to their quick turnaround, impeccable output, friendly service, and reasonable prices. Just upload the "dorkbot" zip file to their service and pay them. You'll have boards in your hands in about two weeks.
+There are two circuit boards (PCBs) needed to assemble the full HeaterMeter which can be sourced from your choice of locations. These can be obtained either by finding someone who has extra (they're usually ordered in 3s and you probably only need one) or by ordering your own set. To order your own set, use any online PCB fab service which supports gerber files. [OSH Park](http://oshpark.com/) is the preferred online service for the U.S., due to their quick turnaround, impeccable output, friendly service, and reasonable prices. Just upload the "Gerber" zip files to their service and pay them. You'll have boards in your hands in about two weeks.
 
-* OSH Park [Base](https://www.oshpark.com/shared_projects/6h0M5IvQ)
-
-![Base Render](http://heatermeter.com/devel/pcb/hm-4.3/render-base.jpg)
+![Base Render](http://heatermeter.com/devel/pcb/hm-4.3/434/render-base.jpg)
 * OSH Park [LCD/Button](https://www.oshpark.com/shared_projects/c29pZaTC)
 
-![LCD Render](http://heatermeter.com/devel/pcb/hm-4.3/render-lcd.jpg)
-* Schematic Image [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434.png) and [Button/LCD](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD.png)
-* EAGLE 6 [schematics and boards](http://heatermeter.com/devel/pcb/hm-4.3/)
-* DorkBot/OSH Park [cam job](http://heatermeter.com/devel/pcb/hm-4.3/DorkbotBry.cam) or cam output [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter434-dorkbot.zip) and [LCD/Button](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD434-dorkbot.zip). Use cam output if you just want a board made with no modifications.
+![LCD Render](http://heatermeter.com/devel/pcb/hm-4.3/434/render-lcd.jpg)
+* Schematic Image [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter.Schematic.png) and [Button/LCD](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD.Schematic.png)
+* KiCad [schematics and boards](https://github.com/CapnBry/HeaterMeter/tree/master/eagle) - Base and LCD folders
+* OSH Park (Gerbers) [Base](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeter-v435-Gerber.zip) and [LCD/Button](http://heatermeter.com/devel/pcb/hm-4.3/HeaterMeterLCD-v5-Gerber.zip).
 * Individual PCBs can be ordered from the Official HeaterMeter Store for both [Thermocouple/Thermistor](https://store.heatermeter.com/products/heatermeter-v4-3-thermocouple-pcb-set) or [Four Thermistor](https://store.heatermeter.com/products/heatermeter-v4-3-circuit-board-set-only)
 
 ## Prepare the PCBs
