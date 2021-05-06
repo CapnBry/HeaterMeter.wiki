@@ -114,7 +114,7 @@ For the HeaterMeter v4.3 Base board, almost all components are soldered on one s
 1|16MHz|RESONATORRESONATOR-PTH|Y1
 1|POW|POWER_JACKPTH|J9|
 
-**Step 10** Add the larger 3 pin orange blob 16MHz resonator in any orientation. Next is the Power jack. You'll be putting stress on this jack, inserting and removing the power plug all the time, so be sure to fill in the holes with solder completely to make a more secure physical connection. If this component is too a tight fit, it is the 12V pin on the back of the connector that is the problem. It is a little bigger than the other pins. Just place your soldering iron tip on it so it is hot when inserted and it will melt the solder finish on the PCB hole to let it slip in.
+**Step 10** Add the larger 3 pin blue blob 16MHz resonator in any orientation (note this used to be orange and is orange in the photo). Next is the Power jack. You'll be putting stress on this jack, inserting and removing the power plug all the time, so be sure to fill in the holes with solder completely to make a more secure physical connection. If this component is too a tight fit, it is the 12V pin on the back of the connector that is the problem. It is a little bigger than the other pins. Just place your soldering iron tip on it so it is hot when inserted and it will melt the solder finish on the PCB hole to let it slip in.
 
 [![Step10](https://heatermeter.com/devel/pcb/hm-4.3/images-base/step10-t.jpg)](https://heatermeter.com/devel/pcb/hm-4.3/images-base/step10.jpg)
 
