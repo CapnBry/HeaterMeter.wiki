@@ -133,7 +133,7 @@ The current status (probe temperatures, etc) in JSON format. Values from inside 
 
 API version 1 (GET/POST) - `/luci/lm/api/config`
 
-Perform a GET request to return the current HeaterMeter configuration JSON object. Like the status request, specific individual parameters can be returned by adding a path to the URI (e.g. `/luci/lm/api/config/sp`), or set with a POST to the same URI. Perform a POST request to the base URI to set one or more parameters by name in the POST body, which will return a `text/plain` result. For a list of settable parameters see, [[URLs and Commands]]
+Perform a GET request to return the current HeaterMeter configuration JSON object. Like the status request, specific individual parameters can be returned by adding a path to the URI (e.g. `/luci/lm/api/config/fsmax`), or set with a POST to the same URI. Perform a POST request to the base URI to set one or more parameters by name in the POST body, which will return a `text/plain` result. For a list of settable parameters see, [[URLs and Commands]]
 
 ~~~
 GET: application/json
@@ -165,9 +165,9 @@ Done!
 ~~~
 
 Example cURL set requests (POSTs):
-  * `curl --data "sp=250&pn0=Pit&apikey=XXXX" http://heatermeter.local/luci/lm/api/config`
-  * identical to first `curl --data "sp=250&pn0=Pit" http://heatermeter.local/luci/lm/api/config?apikey=XXXX`
-  * just a single parameter (sp) `curl --data "value=250" http://heatermeter.local/luci/lm/api/config/sp?apikey=XXXX`
+  * `curl --data "fsmax=100&pn0=Pit&apikey=XXXX" http://heatermeter.local/luci/lm/api/config`
+  * identical to first `curl --data "fsmax=100&pn0=Pit" http://heatermeter.local/luci/lm/api/config?apikey=XXXX`
+  * just a single parameter (fsmax) `curl --data "value=100" http://heatermeter.local/luci/lm/api/config/fsmax?apikey=XXXX`
 
 ## AVR Firmware Upload
 
