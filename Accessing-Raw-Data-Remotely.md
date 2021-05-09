@@ -159,7 +159,7 @@ GET: application/json
 
 POST: text/plain
 User api_write setting 2 values...
-sp to 250 = OK
+fsmax to 100 = OK
 pn0 to Pit = OK
 Done!
 ~~~
