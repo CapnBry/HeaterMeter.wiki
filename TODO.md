@@ -1,4 +1,5 @@
 ### Software TODO list
+* Allow multiple probes to be averaged as control probe. Instead of "first non-disabled" add a checkbox for which probes should be averaged to generate the control temperature. Problem: Where to display/store this new temperature? For most it is a single probe, but this would make it look like there are 5 probes with one being duplicated.
 * Telegram chat bot API in Alarm webui - https://api.telegram.org/bot[BOT_API_KEY]/sendMessage?chat_id=[MY_CHANNEL_NAME]&text=[MY_MESSAGE_TEXT]
 * Startup/recovery derivative integral cut. Make the integral cut when setpoint is achieved dynamic based on temperature derivative
 * Input temperature PT1 filter (configurable 1/Hz).
