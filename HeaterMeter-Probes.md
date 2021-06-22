@@ -121,6 +121,7 @@ Thermocouples have a higher maximum temperature rating, but their low voltage ch
 
 ### Thermistor Advantages
 
+* Much less sensitive to electrical noise / not affected by 2.4GHz wifi.
 * HeaterMeter hardware is cheaper to implement, no amplifier or special connector required.
 * Can use a food probe as a pit probe if the pit probe becomes damaged.
 
