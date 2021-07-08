@@ -74,3 +74,9 @@ Thermocouple support relies on surface mount soldering an 8 pin 3mm x 3mm chip a
 1-4 | Thermistor Probes -- ThermoWorks Pro-Series (Std or Needle) / Maverick ET-72/ET-73 (3ft or High Heat)| [Amazon-T-Std](http://www.amazon.com/dp/B00EZB8W0K/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00EZB8W0K&adid=03P1SGNDWFZ85JC5W569) [Amazon-T-Needle](https://www.amazon.com/dp/B00EZBB8AQ/ref=as_li_ss_til?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B00EZBB8AQ&adid=0J280WDZFM7N5XZM4XF3&) [Amazon-M-3ft](http://www.amazon.com/gp/product/B004W8B3PC/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=B004W8B3PC&linkCode=as2&tag=httpcapnbrnet-20) [Amazon-M-High](https://www.amazon.com/dp/B008OWZMMW?tag=httpcapnbrnet-20&camp=0&creative=0&linkCode=as4&creativeASIN=B008OWZMMW&adid=02TKF6EJVRJFR2HC0FXT&)
 
 **A word about 12V power adapters** - It is highly recommended to get a name brand power supply. A good quality 1A supply can drive a Raspberry Pi 3, Wifi, Servo Damper, and up to a 500mA blower without breaking a sweat. Generic no-name power supplies that can be found on Amazon or eBay might cost half as much but some 1A supplies aren't even capable of providing enough power to power up the Pi and HeaterMeter and will reboot endlessly, on servo movements, or when enabling the blower. In addition, these cheap supplies can lack the noise suppression circuitry which can affect HeaterMeter readings or protection components which can make them unsafe in fault conditions. If purchasing an generic supply it is recommended to use a 2A supply at a minimum to be confident that HeaterMeter will work at all.
+
+### 4.3 PCB Revisions
+* 4.3.3 - Initial release
+* 4.3.4 - Larger annular rings, chamfered corners, better labels
+* 4.3.5 - Conversion to KiCad, replace power and probe jack holes with slots
+* 4.3.6 - Replace probe jacks with CUI MJ1-2503A (were MJ-2508N), thermocouple holes with slots
