@@ -11,7 +11,7 @@ Note: C and D are swapped in newer versions of the software.
 | C | Graph Temperature | This axis is for the temperature of probes degrees. |
 | D | Graph Fan Speed | This axis is the fan speed percent. |
 | E | PID Output % | The current PID output percent is indicated by the size of the bar and the label. There may also be a lighter blue bar inside of the main bar indicating the current blower speed, if max fan speed isn't 100%. The exponential moving average of the output % is displayed as a translucent yellow rectangle "pip" at the correct percentage |
-| F | RF Status | If a probe is of type RF Wireless, the status of the remote connection is indicated in this area. Mouse over the connection icon for more information |
+| F | Status Icons | If an alarm is active, there will be a bell icon here. The bell can be clicked to silence the alarm if it is ringing and you are logged in. There is also a jagged line icon, indicating excessive electrical noise on the probe and that the temperature may not be valid. Clicking the noise icon will display the noise graph if logged in. If a probe is of type RF Wireless, the status of the remote connection is indicated in this area with a wifi-looking icon. Mouse over the connection icon for more information |
 | G | Degrees Per Hour | If a probe has more than one hour's worth of data, and the current temperature is at least 1 degree higher than it was an hour ago, the number of degrees per hour is indicated here. If the temperature is below the high alarm point, duration remaining until that temperature is reached is also shown. |
 | X | Not Shown | Orange regions in the upper graph indicate periods where the system was in lid open mode |
 
