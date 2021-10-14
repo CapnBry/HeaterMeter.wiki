@@ -46,11 +46,11 @@ For the HeaterMeter v4.3 Base board, almost all components are soldered on one s
 
 |Qty|Value     |Device                |Parts|
 |---|----------|----------------------|-----|
-1|DIP28|DIP28|IC2-SOCK|
+1|DIP28|DIP28|IC2-SOCK (optional)|
 3|BS170|BS170|Q1, Q2, Q5
 1|MCP1700-33|MCP1700-33|IC4
 
-**Step 4** IC socket, signal MOSFETs, 3.3V regulator. Install the 28 pin DIP socket for the microcontroller.  The socket has a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328 chip into socket IC2 at this time. The remaining pieces are the parts that look like tiny black water towers with 3 legs. Bend the center lead back at a right angle to the body and then bend it down using your needle nose pliers. The flat front of these devices should be matched to the flat front on the silkscreen of the PCB. Be careful to not mix up the BS170 and MCP1700 parts as they look identical to my naked eyes. The BS170 are identified by having considerably less writing and a little F logo on them.
+**Step 4** IC socket (optional), signal MOSFETs, 3.3V regulator. Install the 28 pin DIP socket for the microcontroller if using this, otherwise install the ATmega328.  The both have a notch on one side which indicates the direction it needs to be placed which matches the silkscreen on the footprint. Do not install the ATmega328 chip into socket IC2 at this time if using the socket. The remaining pieces are the parts that look like tiny black water towers with 3 legs. Bend the center lead back at a right angle to the body and then bend it down using your needle nose pliers. The flat front of these devices should be matched to the flat front on the silkscreen of the PCB. Be careful to not mix up the BS170 and MCP1700 parts as they look identical to my naked eyes. The BS170 are identified by having considerably less writing and a little F logo on them.
 
 [![Step4](https://heatermeter.com/devel/pcb/hm-4.3/images-base/step04-t.jpg)](https://heatermeter.com/devel/pcb/hm-4.3/images-base/step04.jpg)
 
