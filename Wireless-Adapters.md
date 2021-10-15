@@ -13,7 +13,7 @@
 * TP-LINK TL-WN823N 300Mbps Wireless Mini [$15 Amazon](https://www.amazon.com/TP-LINK-TL-WN823N-Mini-Sized-One-Button-10-4-10-8/dp/B0088TKTY2/ref=as_sl_pc_ss_til?tag=httpcapnbrnet-20&linkCode=w01&linkId=LR3MF5DDFEJV654E&creativeASIN=B0088TKTY2)
 * D-Link DWA-121 150Mbps Wireless Nano [$15 Amazon](https://www.amazon.com/D-Link-Wireless-Network-Adapter-DWA-121/dp/B004P8K2JW/ref=as_sl_pc_ss_til?tag=httpcapnbrnet-20&linkCode=w01&linkId=TGQ2D73A5W7DEG53&creativeASIN=B004P8K2JW)
 
-### rtl8192eu
+### Realtek rtl8192eu
 Install the rtl8192eu-firmware package for devices with a rtl8192eu chipset. You can do this by going to System -> Software and entering rtl8192eu in the 'Download and install package' text field.
 
 ## LinkMeter v11 and above
