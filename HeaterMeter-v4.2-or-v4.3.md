@@ -31,3 +31,13 @@ Note that there are many Raspberry Pi boards with the "B" model designation. Ver
 * Raspberry Pi 3 B (wifi) - HeaterMeter 4.3
 * Raspberry Pi 3 B+ (2018 dual band wifi) - HeaterMeter 4.3
 * Raspberry Pi 4 B (2019) - NOT SUPPORTED
+
+## Raspberry Pi Zero
+There are also a few Raspberry Pi Zero boards
+* Raspberry Pi Zero - HeaterMeter 4.3 **requires external wifi adapter**
+* Raspberry Pi Zero W - HeaterMeter 4.3
+* Raspberry Pi Zero WH - HeaterMeter 4.3
+* Raspberry Pi Zero 2 W (2021) - NOT SUPPORTED
+
+## Raspberry Pi Pico
+Not supported. This is actually not even the same sort of device the other Raspberry Pi are, it is strictly a microcontroller (like the ATmega) and not a full computer, which is what the Pi needs to be for a HeaterMeter.
